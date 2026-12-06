@@ -1,4 +1,4 @@
-﻿using BlueprintCore.Actions.Builder;
+using BlueprintCore.Actions.Builder;
 using BlueprintCore.Actions.Builder.ContextEx;
 using BlueprintCore.Blueprints.Configurators;
 using BlueprintCore.Blueprints.Configurators.UnitLogic.ActivatableAbilities;
@@ -39,7 +39,6 @@ using Kingmaker.UnitLogic.Mechanics.Components;
 using Kingmaker.UnitLogic.Mechanics.Conditions;
 using Kingmaker.UnitLogic.Mechanics.Properties;
 using Kingmaker.Utility;
-using Microsoft.Build.Utilities;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -94,6 +93,18 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
             BlueprintUnit SummonedNightcrawlerLich = BlueprintTool.Get<BlueprintUnit>("2158490973a84fe38291089163cb4fa4");
             BlueprintFeature UndeadType = BlueprintTool.Get<BlueprintFeature>("734a29b693e9ec346ba2951b27987e33");
 
+            // 保留旧版存档中已存在的 Buff 引用。
+            BuffConfigurator.New(
+                    "PitOfDespairMobileNightcrawlerUnburrowed", "81dc80dc294b445aaeb4cf574e184419")
+                .SetFlags(BlueprintBuff.Flags.HiddenInUi)
+                .Configure();
+            BlueprintGuid CantMoveBuffGuid = BlueprintGuid.Parse("fcdb9249b94bd924aae64d2de58e21e3");
+
+            BlueprintBuff NightcrawlerFollowBuff = BuffConfigurator.New(
+                    "PitOfDespairNightcrawlerFollow", PitOfDespairFollow.FollowBuffId)
+                .SetFlags(BlueprintBuff.Flags.HiddenInUi)
+                .Configure();
+
             AbilityConfigurator.For(PitOfDespair)
                 .SetDescription(PitOfDespairDescription)
                 // 学派改为死灵学派
@@ -102,10 +113,9 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
                     c.School = SpellSchool.Necromancy;
                 })
 
-                // 40英尺范围，并且只显示敌方目标
+                // 范围预览只显示敌方目标
                 .EditComponent<AbilityAoERadius>(c =>
                 {
-                    c.m_Radius = 40.Feet();
                     c.m_TargetType =
                         Kingmaker.UnitLogic.Abilities.Components.TargetType.Enemy;
                 })
@@ -113,32 +123,47 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
                 // 陷坑和巨虫夜影持续时间改为每施法者等级分钟
                 .EditComponent<AbilityEffectRunAction>(c =>
                 {
-                    foreach (var action in c.Actions.Actions)
+                    foreach (var rootAction in c.Actions.Actions)
                     {
-                        if (action is ContextActionSpawnAreaEffect spawnArea)
+                        ActionTreeUtils.Walk(rootAction, action =>
                         {
-                            spawnArea.DurationValue.Rate = DurationRate.Minutes;
-                        }
+                            if (action is ContextActionSpawnAreaEffect spawnArea)
+                                spawnArea.DurationValue.Rate = DurationRate.Minutes;
 
-                        if (action is ContextActionSpawnMonster spawnMonster)
-                        {
-                            spawnMonster.DurationValue.Rate = DurationRate.Minutes;
-                        }
+                            if (action is ContextActionSpawnMonster spawnMonster)
+                            {
+                                spawnMonster.DurationValue.Rate = DurationRate.Minutes;
+                                if (spawnMonster.m_Blueprint.Guid == SummonedNightcrawlerLich.AssetGuid)
+                                {
+                                    // 原版召唤后会永久施加禁止移动的状态，保留其余召唤动作。
+                                    spawnMonster.AfterSpawn.Actions = spawnMonster.AfterSpawn.Actions
+                                        .Where(a => !(a is ContextActionApplyBuff applyBuff &&
+                                            applyBuff.m_Buff.Guid == CantMoveBuffGuid))
+                                        .Append<GameAction>(new ContextActionApplyBuff
+                                        {
+                                            m_Buff = NightcrawlerFollowBuff.ToReference<BlueprintBuffReference>(),
+                                            Permanent = true
+                                        })
+                                        .ToArray();
+                                }
+                            }
+                        });
                     }
                 })
                 .Configure();
 
 
             AbilityAreaEffectConfigurator.For(PitOfDespairArea)
-                // 实际坑范围增加至40英尺
-                .SetSize(40.Feet())
-
                 // 自带甄选：区域只影响敌人
                 .SetTargetType(BlueprintAbilityAreaEffect.TargetType.Enemy)
 
                 // 坠落时受到20D6钝击伤害
                 .EditComponent<AreaEffectPit>(c =>
                 {
+                    // 原版超过MaxUnitSize的生物会自动避开坑，无须豁免。
+                    // 允许所有体型参加正常的坠坑/反射豁免流程。
+                    c.MaxUnitSize = Kingmaker.Enums.Size.Colossal;
+
                     var originalActions =
                         c.OnFallAction?.Actions ?? Array.Empty<GameAction>();
 
@@ -200,7 +225,13 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
                 .Configure();
 
             UnitConfigurator.For(SummonedNightcrawlerLich)
-                .AddToAddFacts(UndeadType)
+                // 只修改专用的召唤巨虫夜影蓝图，基础移速40英尺。
+                .SetSpeed(40.Feet())
+                // 复用原版巨虫夜影 AI 的钻地和出土能力。
+                .AddToAddFacts(
+                    UndeadType,
+                    BlueprintTool.Get<BlueprintAbility>("06501fbe848142008b21b2065c4c7fbc"),
+                    BlueprintTool.Get<BlueprintAbility>("8e053f50e795427a82afa5e4cc381c85"))
                 .Configure();
 
             BlueprintAbility DoomOfServitude = BlueprintTool.Get<BlueprintAbility>( "24067ba8e0e69a14e83ff397826f6c6d");
@@ -284,119 +315,105 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
                 })
                 .Configure();
 
-            BlueprintAbility AbsoluteDeath = BlueprintTool.Get<BlueprintAbility>( "7d721be6d74f07f4d952ec8d6f8f44a0");
-            BlueprintBuff GreaterHorrifiedThisRoundBuff = BlueprintTool.Get<BlueprintBuff>( "A4C0E7D2B9F64B52A1F1C7E9D0A2B311");
+            BlueprintAbility AbsoluteDeath = BlueprintTool.Get<BlueprintAbility>(
+                "7d721be6d74f07f4d952ee8d6f8f44a0");
 
-
-            // 复制高等恐怖诅咒的原地恐惧Buff。
-            // 该Buff包含Frightened和MovementBan。
-            BlueprintBuff AbsoluteDeathHorrifiedBuff =
-                BuffConfigurator.New(
-                    "AbsoluteDeathHorrifiedBuff",
-                    "6C5E0A9D12B44A849F1C7D3E8B20A671"
-                )
-                .CopyFrom(GreaterHorrifiedThisRoundBuff)
-                .OnConfigure(buff =>
-                {
-                    // 不显示Buff UI
-                    buff.m_Icon = null;
-                })
+            // 独立创建，避免依赖八环法术的配置顺序。
+            BlueprintBuff AbsoluteDeathHorrifiedBuff = BuffConfigurator.New(
+                    "AbsoluteDeathHorrifiedBuff", "6C5E0A9D12B44A849F1C7D3E8B20A671")
+                .AddCondition(Kingmaker.UnitLogic.UnitCondition.Frightened)
+                .AddCondition(Kingmaker.UnitLogic.UnitCondition.MovementBan)
+                .SetFlags(BlueprintBuff.Flags.HiddenInUi)
                 .Configure();
-
 
             AbilityConfigurator.For(AbsoluteDeath)
                 .SetDescription(AbsoluteDeathDescription)
+                // 专门配置伤害数值，明确为CL×10，不依赖原版Rank的类型。
+                .RemoveComponents(c => c is ContextRankConfig rank &&
+                    rank.m_Type == AbilityRankType.DamageBonus)
+                .AddComponent<ContextRankConfig>(c =>
+                {
+                    c.m_Type = AbilityRankType.DamageBonus;
+                    c.m_BaseValueType = ContextRankBaseValueType.CasterLevel;
+                    c.m_Progression = ContextRankProgression.MultiplyByModifier;
+                    c.m_StepLevel = 10;
+                    c.m_UseMin = false;
+                    c.m_UseMax = false;
+                })
                 .EditComponent<AbilityEffectRunAction>(c =>
                 {
-                    ContextActionConditionalSaved willSaved =
-                        c.Actions.Actions
-                            .OfType<ContextActionConditionalSaved>()
-                            .FirstOrDefault();
-
-                    if (willSaved == null)
-                    {
-                        return;
-                    }
-
-                    // 保留原版意志豁免失败时的死亡动作。
-                    ActionList originalWillFailedActions = willSaved.Failed;
-
-                    // 取出原版意志豁免成功时的伤害动作。
-                    // 该动作已经是每施法者等级10点污邪伤害。
-                    ContextActionDealDamage originalDamage =
-                        willSaved.Succeed.Actions
-                            .OfType<ContextActionDealDamage>()
-                            .FirstOrDefault();
-
-                    if (originalDamage == null)
-                    {
-                        return;
-                    }
-
-                    /*
-                     * 意志豁免失败：
-                     * 直接执行原版死亡动作。
-                     */
-                    willSaved.Failed = originalWillFailedActions;
-
-                    /*
-                     * 意志豁免成功：
-                     * 额外进行一次强韧豁免。
-                     *
-                     * 强韧失败：立即死亡。
-                     * 强韧成功：每施法者等级10点伤害，并原地恐惧1轮。
-                     */
-                    willSaved.Succeed = new ActionList
+                    c.SavingThrowType = SavingThrowType.Will;
+                    // 完整替换效果树，避免只搜索最外层失败后静默跳过。
+                    c.Actions = new ActionList
                     {
                         Actions = new GameAction[]
                         {
-                            new ContextActionSavingThrow
+                            new ContextActionConditionalSaved
                             {
-                                Type = SavingThrowType.Fortitude,
-
-                                Actions = new ActionList
+                                Failed = new ActionList
+                                {
+                                    Actions = new GameAction[] { new ContextActionKill() }
+                                },
+                                Succeed = new ActionList
                                 {
                                     Actions = new GameAction[]
                                     {
-                                        new ContextActionConditionalSaved
+                                        new ContextActionSavingThrow
                                         {
-                                            Failed = new ActionList
+                                            Type = SavingThrowType.Fortitude,
+                                            UseDCFromContextSavingThrow = true,
+                                            Actions = new ActionList
                                             {
                                                 Actions = new GameAction[]
                                                 {
-                                                    new ContextActionKill()
-                                                }
-                                            },
-
-                                            Succeed = new ActionList
-                                            {
-                                                Actions = new GameAction[]
-                                                {
-                                                    originalDamage,
-
-                                                    new ContextActionApplyBuff
+                                                    new ContextActionConditionalSaved
                                                     {
-                                                        m_Buff =
-                                                            AbsoluteDeathHorrifiedBuff
-                                                                .ToReference<
-                                                                    BlueprintBuffReference>(),
-
-                                                        ToCaster = false,
-
-                                                        DurationValue =
-                                                            new ContextDurationValue
+                                                        Failed = new ActionList
+                                                        {
+                                                            Actions = new GameAction[]
                                                             {
-                                                                Rate =
-                                                                    DurationRate.Rounds,
-
-                                                                DiceType =
-                                                                    DiceType.Zero,
-
-                                                                DiceCountValue = 0,
-
-                                                                // 固定持续1轮
-                                                                BonusValue = 1
+                                                                new ContextActionKill()
                                                             }
+                                                        },
+                                                        Succeed = new ActionList
+                                                        {
+                                                            Actions = new GameAction[]
+                                                            {
+                                                                new ContextActionDealDamage
+                                                                {
+                                                                    DamageType = new DamageTypeDescription
+                                                                    {
+                                                                        Type = DamageType.Energy,
+                                                                        Energy = DamageEnergyType.Unholy
+                                                                    },
+                                                                    Value = new ContextDiceValue
+                                                                    {
+                                                                        DiceType = DiceType.Zero,
+                                                                        DiceCountValue = 0,
+                                                                        BonusValue = new ContextValue
+                                                                        {
+                                                                            ValueType = ContextValueType.Rank,
+                                                                            ValueRank = AbilityRankType.DamageBonus
+                                                                        }
+                                                                    },
+                                                                    HalfIfSaved = false,
+                                                                    IgnoreCritical = true
+                                                                },
+                                                                new ContextActionApplyBuff
+                                                                {
+                                                                    m_Buff = AbsoluteDeathHorrifiedBuff
+                                                                        .ToReference<BlueprintBuffReference>(),
+                                                                    ToCaster = false,
+                                                                    DurationValue = new ContextDurationValue
+                                                                    {
+                                                                        Rate = DurationRate.Rounds,
+                                                                        DiceType = DiceType.Zero,
+                                                                        DiceCountValue = 0,
+                                                                        BonusValue = 1
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
                                                     }
                                                 }
                                             }
@@ -406,9 +423,6 @@ namespace CruoromancerTweaks.ModifiedContent.Spells.Necromancy
                             }
                         }
                     };
-
-                    // 最外层豁免仍然是意志豁免。
-                    c.SavingThrowType = SavingThrowType.Will;
                 })
                 .Configure();
         }
