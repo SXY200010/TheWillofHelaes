@@ -1158,5 +1158,905 @@
     "frFR": "Le pressentiment d'une mort imminente envahit le cœur de la cible. Si elle rate son jet de Volonté, elle meurt immédiatement. Si elle le réussit, elle doit aussi réussir un jet de Vigueur ou mourir malgré tout. Si elle réussit les deux, elle subit 10 dégâts par niveau de lanceur de sorts et reste sur place sous un effet de terreur pendant 1 round.",
     "ruRU": "Предчувствие смерти наполняет сердце цели. При провале спасброска Воли она немедленно погибает. При успехе она должна дополнительно пройти спасбросок Стойкости; провал также означает немедленную смерть. При успехе обоих спасбросков цель получает 10 урона за уровень заклинателя и остаётся на месте под действием страха на 1 раунд.",
     "esES": "Un presentimiento de muerte inminente invade el corazón del objetivo. Si falla la salvación de Voluntad, muere al instante. Si la supera, debe superar además una de Fortaleza o también muere. Si supera ambas, sufre 10 de daño por nivel de lanzador y permanece en su sitio bajo un efecto de miedo durante 1 asalto."
+  },
+
+    {
+        "Key":  "NecromancyAffinityLichFeature.Name",
+        "enGB":  "Necromancy Affinity",
+        "zhCN":  "死灵亲和",
+        "deDE":  "Affinität zur Nekromantie",
+        "frFR":  "Affinité nécromantique",
+        "ruRU":  "Сродство к некромантии",
+        "esES":  "Afinidad nigromántica"
+    },
+    {
+        "Key":  "NecromancyAffinityLichFeature.Description",
+        "enGB":  "Liches possess Necromantic Affinity and Negative Energy Affinity. If the creature already has Negative Energy Affinity, it gains a +1 bonus to the spell DC of all Necromancy spells it casts.",
+        "zhCN":  "巫妖拥有死灵亲和与负向能量亲和；若其已具备负向能量亲和，则额外获得 + 1 死灵学派法术DC。",
+        "deDE":  "Liche besitzen Affinität zur Nekromantie und zu negativer Energie. Besitzt die Kreatur bereits Affinität zu negativer Energie, steigt der SG all ihrer Nekromantiezauber um 1.",
+        "frFR":  "Les liches possèdent une affinité pour la nécromancie et pour l’énergie négative. Si la créature possède déjà cette dernière, le DD de tous ses sorts de nécromancie augmente de 1.",
+        "ruRU":  "Личи обладают сродством к некромантии и к негативной энергии. Если у существа уже есть сродство к негативной энергии, СЛ всех его заклинаний некромантии повышается на 1.",
+        "esES":  "Los liches poseen afinidad nigromántica y afinidad con la energía negativa. Si la criatura ya posee afinidad con la energía negativa, la CD de todos sus conjuros de nigromancia aumenta en 1."
+    },
+    {
+        "Key":  "NecromancySpellDCBonusCheckerFeature.Name",
+        "enGB":  "Necromancy spell Strengthen",
+        "zhCN":  "死灵法术强化",
+        "deDE":  "Verstärkte Nekromantie",
+        "frFR":  "Nécromancie renforcée",
+        "ruRU":  "Усиленная некромантия",
+        "esES":  "Nigromancia potenciada"
+    },
+    {
+        "Key":  "NegativeEnergyAffinityLichFeature.Description",
+        "enGB":  "Liches react to positive and negative energy as undead creatures do: positive energy deals damage to them, while negative energy heals them.",
+        "zhCN":  "巫妖对正向能量与负向能量的反应和不死生物一致：正向能量会对其造成伤害，负向能量则能恢复其生命值。",
+        "deDE":  "Liche reagieren auf positive und negative Energie wie Untote. Positive Energie schadet ihnen, negative Energie heilt sie.",
+        "frFR":  "Les liches réagissent aux énergies positive et négative comme les morts-vivants. L’énergie positive les blesse et l’énergie négative les soigne.",
+        "ruRU":  "Личи реагируют на позитивную и негативную энергию как нежить. Позитивная энергия наносит им урон, а негативная исцеляет их.",
+        "esES":  "Los liches reaccionan a las energías positiva y negativa como los muertos vivientes. La energía positiva les inflige daño y la negativa los cura."
+    },
+    {
+        "Key":  "IndestructibleBonesFeature.Description",
+        "enGB":  "Liches gain Damage Reduction (DR) 15/—, a +2 bonus to Armor Class (AC), and Spell Resistance 10. Any enemy that hits the lich suffers the Flesh Rot Curse, taking a −2 penalty to all attack rolls until the end of combat. This effect does not stack from multiple hits.",
+        "zhCN":  "巫妖拥有伤害减免 15/—，防御等级 + 2，法术抗力 10。任何击中巫妖的敌人将受到腐肉诅咒影响，直至本场战斗结束，其所有攻击检定承受−2 减值；该效果不会因多次命中叠加。",
+        "deDE":  "Liche erhalten Schadensreduzierung 15/—, einen Bonus von +2 auf die RK und Zauberresistenz 10. Jeder Gegner, der den Lich trifft, erleidet bis zum Kampfende durch den Fluch der Fleischfäule einen Malus von −2 auf alle Angriffswürfe. Mehrere Treffer kumulieren den Effekt nicht.",
+        "frFR":  "Les liches gagnent une réduction des dégâts de 15/—, un bonus de +2 à la CA et une résistance à la magie de 10. Tout ennemi qui touche la liche subit la malédiction de putréfaction, qui impose un malus de −2 à tous ses jets d’attaque jusqu’à la fin du combat. Les effets de plusieurs coups ne se cumulent pas.",
+        "ruRU":  "Личи получают снижение урона 15/—, бонус +2 к КБ и сопротивление магии 10. Враг, попавший по личу, до конца боя страдает от проклятия гниения плоти со штрафом −2 ко всем броскам атаки. Эффект нескольких попаданий не складывается.",
+        "esES":  "Los liches obtienen reducción de daño 15/—, un bonificador de +2 a la CA y resistencia a conjuros 10. Todo enemigo que golpee al liche sufre la maldición de putrefacción, con un penalizador de −2 a todas sus tiradas de ataque hasta el final del combate. Los efectos de varios impactos no se acumulan."
+    },
+    {
+        "Key":  "EndlessDeadLichFeature.Name",
+        "enGB":  "Endless Dead",
+        "zhCN":  "无尽死尸",
+        "deDE":  "Schar der Untoten",
+        "frFR":  "Horde des morts",
+        "ruRU":  "Нескончаемая нежить",
+        "esES":  "Horda de muertos"
+    },
+    {
+        "Key":  "EndlessDeadLichFeature.Description",
+        "enGB":  "Whenever the lich summons undead via animate dead, greater animate dead, control undead, or lesser control undead. Each such undead also gains one teamwork feats and Damage Reduction 15/—.",
+        "zhCN":  "巫妖施展次等操纵亡者、操纵亡者、唤起死灵与高等唤起死灵召唤不死生物时；同时这些不死生物将获得 1 项团队专长，以及伤害减免 15/—。",
+        "deDE":  "Jeder Untote, den der Lich durch Tote beleben, Mächtiges Tote beleben, Untote kontrollieren oder Schwächeres Untote kontrollieren beschwört, erhält ein Gemeinschaftstalent und Schadensreduzierung 15/—.",
+        "frFR":  "Chaque mort-vivant invoqué par la liche à l’aide d’animation des morts, d’animation supérieure des morts, de contrôle des morts-vivants ou de contrôle mineur des morts-vivants gagne un don de coopération et une réduction des dégâts de 15/—.",
+        "ruRU":  "Каждый мертвец, призванный личом с помощью оживления мёртвых, великого оживления мёртвых, контроля нежити или малого контроля нежити, получает одну командную черту и снижение урона 15/—.",
+        "esES":  "Cada muerto viviente que el liche invoque mediante animar a los muertos, animar a los muertos mayor, controlar muertos vivientes o controlar muertos vivientes menor obtiene una dote de equipo y reducción de daño 15/—."
+    },
+    {
+        "Key":  "LichDisasterDomainSelection.Name",
+        "enGB":  "Disaster Domain",
+        "zhCN":  "灾厄领域",
+        "deDE":  "Domäne des Unheils",
+        "frFR":  "Domaine du désastre",
+        "ruRU":  "Домен бедствия",
+        "esES":  "Dominio del desastre"
+    },
+    {
+        "Key":  "LichDisasterDomainSelection.Description",
+        "enGB":  "As lords of death, lich may select one domain and gain its associated abilities.",
+        "zhCN":  "巫妖作为死亡领主，可以选择一个领域并获得其能力。",
+        "deDE":  "Als Herren des Todes dürfen Liche eine Domäne wählen und erhalten deren Fähigkeiten.",
+        "frFR":  "En tant que seigneurs de la mort, les liches peuvent choisir un domaine et obtenir les pouvoirs qui lui sont associés.",
+        "ruRU":  "Как владыка смерти, лич может выбрать один домен и получить связанные с ним способности.",
+        "esES":  "Como señores de la muerte, los liches pueden elegir un dominio y adquirir sus aptitudes."
+    },
+    {
+        "Key":  "EndlessDeadLichSummonAreaBuff.Name",
+        "enGB":  "Endless Dead",
+        "zhCN":  "无尽死亡",
+        "deDE":  "Schar der Untoten",
+        "frFR":  "Horde des morts",
+        "ruRU":  "Нескончаемая нежить",
+        "esES":  "Horda de muertos"
+    },
+    {
+        "Key":  "EndlessDeadLichSummonAreaBuff.Description",
+        "enGB":  "Lich can endow their undead followers with additional features",
+        "zhCN":  "巫妖可以赋予自己的亡灵随从额外的特长",
+        "deDE":  "Liche können ihren untoten Gefolgsleuten zusätzliche Fähigkeiten verleihen.",
+        "frFR":  "Les liches peuvent conférer des capacités supplémentaires à leurs serviteurs morts-vivants.",
+        "ruRU":  "Личи могут наделять своих слуг-мертвецов дополнительными способностями.",
+        "esES":  "Los liches pueden conceder aptitudes adicionales a sus seguidores muertos vivientes."
+    },
+    {
+        "Key":  "AnimateDeadLesserLichFeature.Name",
+        "enGB":  "Animate Dead Lesser",
+        "zhCN":  "次等操纵亡者",
+        "deDE":  "Schwächeres Tote beleben",
+        "frFR":  "Animation mineure des morts",
+        "ruRU":  "Малое оживление мёртвых",
+        "esES":  "Animar a los muertos menor"
+    },
+    {
+        "Key":  "AnimateDeadLesserLichFeature.Description",
+        "enGB":  "This spell calls forth 1d3+1 skeletal warriors. They appear in spaces you designate and act according to their initiative rolls. They will attack your enemies to the best of their ability.",
+        "zhCN":  "此法术唤起 1d3+1 名骷髅战将。它们会在你指定的位置出现并根据其先攻检定结果行动。它们会尽全力攻击你的敌人。",
+        "deDE":  "Dieser Zauber beschwört 1W3+1 Skelettkrieger. Sie erscheinen an den von dir bestimmten Orten, handeln entsprechend ihren Initiativewürfen und greifen deine Feinde nach Kräften an.",
+        "frFR":  "Ce sort invoque 1d3+1 guerriers squelettes. Ils apparaissent aux emplacements que vous désignez, agissent selon leurs jets d’initiative et attaquent vos ennemis de leur mieux.",
+        "ruRU":  "Это заклинание призывает 1d3+1 скелетов-воинов. Они появляются в указанных вами местах, действуют согласно своим броскам инициативы и атакуют ваших врагов по мере сил.",
+        "esES":  "Este conjuro invoca 1d3+1 guerreros esqueléticos. Aparecen en los espacios que designes, actúan según sus tiradas de iniciativa y atacan a tus enemigos lo mejor que pueden."
+    },
+    {
+        "Key":  "AnimateDeadLichFeature.Name",
+        "enGB":  "Animate Dead",
+        "zhCN":  "操纵亡者",
+        "deDE":  "Tote beleben",
+        "frFR":  "Animation des morts",
+        "ruRU":  "Оживление мёртвых",
+        "esES":  "Animar a los muertos"
+    },
+    {
+        "Key":  "AnimateDeadLichFeature.Description",
+        "enGB":  "This spell calls forth 1d4+2 skeletal warriors. They appear in spaces you designate and act according to their initiative rolls. They will attack your enemies to the best of their ability.",
+        "zhCN":  "此法术唤起 1d4+2 名骷髅战将。它们会在你指定的位置出现并根据其先攻检定结果行动。它们会尽全力攻击你的敌人。",
+        "deDE":  "Dieser Zauber beschwört 1W4+2 Skelettkrieger. Sie erscheinen an den von dir bestimmten Orten, handeln entsprechend ihren Initiativewürfen und greifen deine Feinde nach Kräften an.",
+        "frFR":  "Ce sort invoque 1d4+2 guerriers squelettes. Ils apparaissent aux emplacements que vous désignez, agissent selon leurs jets d’initiative et attaquent vos ennemis de leur mieux.",
+        "ruRU":  "Это заклинание призывает 1d4+2 скелетов-воинов. Они появляются в указанных вами местах, действуют согласно своим броскам инициативы и атакуют ваших врагов по мере сил.",
+        "esES":  "Este conjuro invoca 1d4+2 guerreros esqueléticos. Aparecen en los espacios que designes, actúan según sus tiradas de iniciativa y atacan a tus enemigos lo mejor que pueden."
+    },
+    {
+        "Key":  "CreateUndeadBaseLichFeature.Name",
+        "enGB":  "Create Undead",
+        "zhCN":  "唤起死灵",
+        "deDE":  "Untote erschaffen",
+        "frFR":  "Création de morts-vivants",
+        "ruRU":  "Создание нежити",
+        "esES":  "Crear muertos vivientes"
+    },
+    {
+        "Key":  "CreateUndeadBaseLichFeature.Description",
+        "enGB":  "This spell summons a grave knight or a suit of guardian armor. It appears at the location you designate and acts according to its initiative check result. It will do everything in its power to attack your enemies.",
+        "zhCN":  "此法术能召唤出一个坟墓骑士或一副守护者盔甲。它会在你指定的位置出现并根据其先攻检定结果行动。它会尽全力攻击你的敌人。",
+        "deDE":  "Dieser Zauber beschwört einen Grabesritter oder eine Wächterrüstung. Die Kreatur erscheint am gewählten Ort, handelt gemäß ihrem Initiativewurf und greift deine Feinde nach Kräften an.",
+        "frFR":  "Ce sort invoque un chevalier sépulcral ou une armure gardienne. La créature apparaît à l’emplacement désigné, agit selon son jet d’initiative et attaque vos ennemis de son mieux.",
+        "ruRU":  "Это заклинание призывает могильного рыцаря или доспех стража. Существо появляется в указанном месте, действует согласно своему броску инициативы и атакует ваших врагов по мере сил.",
+        "esES":  "Este conjuro invoca a un caballero sepulcral o una armadura guardiana. La criatura aparece donde indiques, actúa según su tirada de iniciativa y ataca a tus enemigos lo mejor que puede."
+    },
+    {
+        "Key":  "EndlessDeadOutflankLichProgression.Name",
+        "enGB":  "Outflank",
+        "zhCN":  "包抄",
+        "deDE":  "Ausmanövrieren",
+        "frFR":  "Prise en tenaille",
+        "ruRU":  "Обход с фланга",
+        "esES":  "Flanqueo superior"
+    },
+    {
+        "Key":  "EndlessDeadOutflankLichProgression.Description",
+        "enGB":  "When you and an ally with the same expertise team up to attack the same creature, the bonus to your attack roll during the attack becomes +4. Additionally, when you deal a critical hit to the targeted creature, your ally can make an opportunistic attack.",
+        "zhCN":  "当你与同样拥有此专长的盟友夹击同一生物时，你在夹击时获得的攻击检定加值变为+4。另外，当你对被夹击生物造成重击时，你的盟友可进行一次借机攻击。",
+        "deDE":  "Wenn du und ein Verbündeter mit diesem Talent dieselbe Kreatur flankieren, steigt der Bonus auf eure Angriffswürfe auf +4. Erzielst du gegen sie einen kritischen Treffer, kann der Verbündete einen Gelegenheitsangriff ausführen.",
+        "frFR":  "Lorsque vous prenez une créature en tenaille avec un allié qui possède ce don, le bonus à vos jets d’attaque passe à +4. Si vous infligez un coup critique à la cible, votre allié peut effectuer une attaque d’opportunité.",
+        "ruRU":  "Когда вы и союзник с этой чертой атакуете одно существо с флангов, бонус к броскам атаки увеличивается до +4. Если вы наносите цели критический удар, союзник может совершить внеочередную атаку.",
+        "esES":  "Cuando tú y un aliado con esta dote flanqueáis a la misma criatura, el bonificador a las tiradas de ataque aumenta a +4. Si asestas un golpe crítico a la criatura, tu aliado puede realizar un ataque de oportunidad."
+    },
+    {
+        "Key":  "EndlessDeadCoordinatedDefenseLichProgression.Name",
+        "enGB":  "CoordinatedDefense",
+        "zhCN":  "协同防御",
+        "deDE":  "Koordinierte Verteidigung",
+        "frFR":  "Défense coordonnée",
+        "ruRU":  "Согласованная защита",
+        "esES":  "Defensa coordinada"
+    },
+    {
+        "Key":  "EndlessDeadCoordinatedDefenseLichProgression.Description",
+        "enGB":  "Whenever you are adjacent to an ally who also has this feat, you receive a +2 competence bonus to your Combat Maneuver Defense (CMD). This bonus increases to +4 if the creature attempting the combat maneuver is larger than both you and your ally.",
+        "zhCN":  "位于带有该专长的队友附近时，你的战技防御获得+2表现加值。如果施放战技的生物大于你和队友，该加值提高至+4。",
+        "deDE":  "Stehst du neben einem Verbündeten mit diesem Talent, erhältst du einen Kompetenzbonus von +2 auf die KMV. Der Bonus steigt auf +4, wenn die Kreatur, die das Kampfmanöver ausführt, größer ist als ihr beide.",
+        "frFR":  "Lorsque vous êtes adjacent à un allié qui possède ce don, vous gagnez un bonus d’aptitude de +2 au DMD. Ce bonus passe à +4 si la créature qui tente la manœuvre est plus grande que vous deux.",
+        "ruRU":  "Находясь рядом с союзником с этой чертой, вы получаете бонус умения +2 к защите от боевых манёвров. Бонус повышается до +4, если выполняющее манёвр существо крупнее вас обоих.",
+        "esES":  "Mientras estés adyacente a un aliado con esta dote, obtienes un bonificador de competencia de +2 a la DMC. Aumenta a +4 si la criatura que intenta la maniobra es más grande que ambos."
+    },
+    {
+        "Key":  "EndlessDeadAlliedSpellcasterLichProgression.Name",
+        "enGB":  "AlliedSpellcaster",
+        "zhCN":  "结盟施法者",
+        "deDE":  "Verbündeter Zauberwirker",
+        "frFR":  "Lanceur de sorts allié",
+        "ruRU":  "Союзный заклинатель",
+        "esES":  "Lanzador de conjuros aliado"
+    },
+    {
+        "Key":  "EndlessDeadAlliedSpellcasterLichProgression.Description",
+        "enGB":  "With the help of your allies, you are skilled at using your spells to pierce the protections of other creatures.Effect: When you are adjacent to an ally who has this feat, you gain a +2 bonus on concentration checks and caster level checks made to overcome spell resistance.",
+        "zhCN":  "在盟友的帮助下，你能熟练地用你的法术刺透其他生物的防护。效果：当你与拥有此专长的盟友邻接时，你将在专注检定和用于穿透法术抗力的施法者等级检定中获得+2加值。",
+        "deDE":  "Stehst du neben einem Verbündeten mit diesem Talent, erhältst du +2 auf Konzentrationswürfe und Zauberstufenwürfe zur Überwindung von Zauberresistenz.",
+        "frFR":  "Lorsque vous êtes adjacent à un allié qui possède ce don, vous gagnez un bonus de +2 aux tests de concentration et aux tests de niveau de lanceur de sorts pour vaincre la résistance à la magie.",
+        "ruRU":  "Находясь рядом с союзником с этой чертой, вы получаете бонус +2 к проверкам концентрации и уровня заклинателя для преодоления сопротивления магии.",
+        "esES":  "Mientras estés adyacente a un aliado con esta dote, obtienes un bonificador de +2 a las pruebas de concentración y de nivel de lanzador para superar la resistencia a conjuros."
+    },
+    {
+        "Key":  "EndlessDeadBackToBackLichProgression.Name",
+        "enGB":  "BackToBack",
+        "zhCN":  "背靠背",
+        "deDE":  "Rücken an Rücken",
+        "frFR":  "Dos à dos",
+        "ruRU":  "Спина к спине",
+        "esES":  "Espalda con espalda"
+    },
+    {
+        "Key":  "EndlessDeadBackToBackLichProgression.Description",
+        "enGB":  "You and your allies share each other\u0027s vision.Effect: When you are flanked and adjacent to an ally who has this feat, you gain a +2 circumstance bonus to AC against attacks made by the opponents flanking you.",
+        "zhCN":  "你与盟友共享彼此的视野。效果：当你遭到夹击且与拥有此专长的盟友邻接时，在对抗夹击你的对手所发动的攻击时，你的AC将获得+2环境加值。",
+        "deDE":  "Wirst du flankiert und stehst neben einem Verbündeten mit diesem Talent, erhältst du einen Situationsbonus von +2 auf die RK gegen Angriffe der Gegner, die dich flankieren.",
+        "frFR":  "Lorsque vous êtes pris en tenaille et adjacent à un allié qui possède ce don, vous gagnez un bonus de circonstances de +2 à la CA contre les attaques des adversaires qui vous prennent en tenaille.",
+        "ruRU":  "Если вас атакуют с флангов и рядом есть союзник с этой чертой, вы получаете ситуационный бонус +2 к КБ против атак фланкирующих противников.",
+        "esES":  "Si estás flanqueado y adyacente a un aliado con esta dote, obtienes un bonificador de circunstancia de +2 a la CA contra los ataques de quienes te flanquean."
+    },
+    {
+        "Key":  "EndlessDeadCoordinatedManeuversLichProgression.Name",
+        "enGB":  "CoordinatedManeuvers",
+        "zhCN":  "协调战技",
+        "deDE":  "Koordinierte Manöver",
+        "frFR":  "Manœuvres coordonnées",
+        "ruRU":  "Согласованные манёвры",
+        "esES":  "Maniobras coordinadas"
+    },
+    {
+        "Key":  "EndlessDeadCoordinatedManeuversLichProgression.Description",
+        "enGB":  "You are skilled at performing dangerous combat maneuvers together with your allies.Effect: When you are adjacent to an ally who also has this feat, you gain a +2 competence bonus on all combat maneuver checks. When you attempt to escape from a grapple, this bonus increases to +4.",
+        "zhCN":  "你很擅长与盟友一起施展危险的战技。效果：当你与同样拥有此专长的盟友邻接时，你所有的战技检定获得+2表现加值。当你试图从擒抱中挣脱出来时，此加值增加至+4。",
+        "deDE":  "Stehst du neben einem Verbündeten mit diesem Talent, erhältst du einen Kompetenzbonus von +2 auf alle Kampfmanöverwürfe. Beim Befreien aus einem Ringkampf steigt er auf +4.",
+        "frFR":  "Lorsque vous êtes adjacent à un allié qui possède ce don, vous gagnez un bonus d’aptitude de +2 à tous vos tests de manœuvre offensive. Ce bonus passe à +4 pour vous dégager d’une lutte.",
+        "ruRU":  "Находясь рядом с союзником с этой чертой, вы получаете бонус умения +2 ко всем проверкам боевых манёвров. При попытке вырваться из захвата он повышается до +4.",
+        "esES":  "Mientras estés adyacente a un aliado con esta dote, obtienes un bonificador de competencia de +2 a todas las pruebas de maniobras de combate. Aumenta a +4 al intentar escapar de una presa."
+    },
+    {
+        "Key":  "EndlessDeadPreciseStrikeLichProgression.Name",
+        "enGB":  "PreciseStrike",
+        "zhCN":  "精准打击",
+        "deDE":  "Präziser Schlag",
+        "frFR":  "Frappe précise",
+        "ruRU":  "Точный удар",
+        "esES":  "Golpe preciso"
+    },
+    {
+        "Key":  "EndlessDeadPreciseStrikeLichProgression.Description",
+        "enGB":  "When you and an ally who also has this feat are flanking the same creature, each successful melee attack you make deals an additional 1d6 points of precision damage. This damage bonus stacks with other sources of precision damage (such as sneak attack). This bonus is not multiplied on a critical hit.",
+        "zhCN":  "当你与同样拥有此专长的盟友夹击同一生物时，你每次成功的近战攻击都会造成额外的1d6点精准伤害。该伤害加值可与其他精准伤害来源（如偷袭）叠加。此加值不会在重击时乘倍。",
+        "deDE":  "Flankierst du eine Kreatur gemeinsam mit einem Verbündeten mit diesem Talent, verursacht jeder deiner erfolgreichen Nahkampfangriffe zusätzlich 1W6 Präzisionsschaden. Dieser Schaden kumuliert mit anderem Präzisionsschaden, etwa durch hinterhältige Angriffe, und wird bei kritischen Treffern nicht vervielfacht.",
+        "frFR":  "Lorsque vous prenez une créature en tenaille avec un allié qui possède ce don, chacune de vos attaques de corps à corps réussies inflige 1d6 dégâts de précision supplémentaires. Ils se cumulent avec les autres dégâts de précision, comme ceux d’une attaque sournoise, et ne sont pas multipliés en cas de coup critique.",
+        "ruRU":  "Если вы фланкируете существо вместе с союзником с этой чертой, каждое ваше успешное попадание в ближнем бою наносит дополнительно 1d6 точного урона. Он складывается с другими источниками точного урона, например скрытой атакой, и не умножается при критическом попадании.",
+        "esES":  "Cuando flanqueas a una criatura junto a un aliado con esta dote, cada ataque cuerpo a cuerpo acertado inflige 1d6 puntos adicionales de daño de precisión. Este daño se acumula con otras fuentes de daño de precisión, como el ataque furtivo, y no se multiplica con un golpe crítico."
+    },
+    {
+        "Key":  "EndlessDeadShakeItOffLichProgression.Name",
+        "enGB":  "ShakeItOff",
+        "zhCN":  "摆脱困境",
+        "deDE":  "Abschütteln",
+        "frFR":  "Serrer les coudes",
+        "ruRU":  "Стряхнуть",
+        "esES":  "Sacudírselo"
+    },
+    {
+        "Key":  "EndlessDeadShakeItOffLichProgression.Description",
+        "enGB":  "You gain a +1 bonus on saving throws for each ally adjacent to you who has this feat (maximum +4).",
+        "zhCN":  "你每跟一个拥有此专长的盟友邻接，豁免检定便获得+1加值（最高+4）。",
+        "deDE":  "Für jeden angrenzenden Verbündeten mit diesem Talent erhältst du +1 auf Rettungswürfe, bis zu +4.",
+        "frFR":  "Vous gagnez un bonus de +1 aux jets de sauvegarde par allié adjacent possédant ce don, jusqu’à +4.",
+        "ruRU":  "Вы получаете бонус +1 к спасброскам за каждого соседнего союзника с этой чертой, максимум +4.",
+        "esES":  "Obtienes un bonificador de +1 a las tiradas de salvación por cada aliado adyacente con esta dote, hasta un máximo de +4."
+    },
+    {
+        "Key":  "EndlessDeadShieldedCasterLichProgression.Name",
+        "enGB":  "ShieldedCaster",
+        "zhCN":  "持盾施法者",
+        "deDE":  "Geschützter Zauberwirker",
+        "frFR":  "Lanceur de sorts protégé",
+        "ruRU":  "Защищённый заклинатель",
+        "esES":  "Lanzador protegido"
+    },
+    {
+        "Key":  "EndlessDeadShieldedCasterLichProgression.Description",
+        "enGB":  "When you cast complex spells, your allies shield you.Effect: When you are adjacent to an ally who also has this feat, you gain a +4 competence bonus on concentration checks. If the ally wields a buckler or light shield, this bonus increases by +1. If the ally wields a heavy shield or tower shield, this bonus increases by +2.",
+        "zhCN":  "当你施展复杂的法术时，你的盟友会掩护你。效果：当你与同样拥有此专长的盟友邻接时，你的专注检定将获得+4表现加值。若队友持有小圆盾或轻型盾牌，则此加值将+1。若队友持有重型盾牌或塔盾，则此加值将+2。",
+        "deDE":  "Stehst du neben einem Verbündeten mit diesem Talent, erhältst du einen Kompetenzbonus von +4 auf Konzentrationswürfe. Führt der Verbündete einen Faustschild oder leichten Schild, steigt der Bonus um +1, bei einem schweren Schild oder Turmschild um +2.",
+        "frFR":  "Lorsque vous êtes adjacent à un allié qui possède ce don, vous gagnez un bonus d’aptitude de +4 aux tests de concentration. Ce bonus augmente de +1 si l’allié porte une rondache ou un bouclier léger, ou de +2 s’il porte un bouclier lourd ou un pavois.",
+        "ruRU":  "Находясь рядом с союзником с этой чертой, вы получаете бонус умения +4 к проверкам концентрации. Если союзник использует баклер или лёгкий щит, бонус повышается на +1, а если тяжёлый или башенный щит — на +2.",
+        "esES":  "Mientras estés adyacente a un aliado con esta dote, obtienes un bonificador de competencia de +4 a las pruebas de concentración. Aumenta en +1 si lleva una rodela o un escudo ligero y en +2 si lleva un escudo pesado o pavés."
+    },
+    {
+        "Key":  "EndlessDeadShieldWallLichProgression.Name",
+        "enGB":  "ShieldWall",
+        "zhCN":  "盾墙",
+        "deDE":  "Schildwall",
+        "frFR":  "Mur de boucliers",
+        "ruRU":  "Стена щитов",
+        "esES":  "Muro de escudos"
+    },
+    {
+        "Key":  "EndlessDeadShieldWallLichProgression.Description",
+        "enGB":  "When you are wielding a shield and are adjacent to an ally who also wields a shield and has this feat, the shield bonus to your AC increases, depending on the type of shield your ally wields. If the ally wields a buckler or light shield, the shield bonus increases by +1. If the ally wields a heavy shield or tower shield, the shield bonus increases by +2.",
+        "zhCN":  "当你持有盾牌位于一个同样持有盾牌且具有该专长的队友附近时，盾牌带来的防御等级加值提升，数值取决于队友所持盾牌类型。如队友持有小圆盾或轻型盾牌，盾牌加值提升+1。如队友持有重型盾牌或塔盾，盾牌加值提升+2。",
+        "deDE":  "Führst du einen Schild und stehst neben einem Verbündeten, der ebenfalls einen Schild führt und dieses Talent besitzt, steigt dein Schildbonus auf die RK. Bei einem Faustschild oder leichten Schild des Verbündeten steigt er um +1, bei einem schweren Schild oder Turmschild um +2.",
+        "frFR":  "Si vous maniez un bouclier et êtes adjacent à un allié qui manie également un bouclier et possède ce don, votre bonus de bouclier à la CA augmente de +1 si son bouclier est une rondache ou un bouclier léger, ou de +2 s’il s’agit d’un bouclier lourd ou d’un pavois.",
+        "ruRU":  "Если вы используете щит и находитесь рядом с союзником, который тоже использует щит и имеет эту черту, ваш бонус щита к КБ повышается на +1 за баклер или лёгкий щит союзника либо на +2 за тяжёлый или башенный щит.",
+        "esES":  "Si empuñas un escudo y estás adyacente a un aliado que también empuña un escudo y posee esta dote, tu bonificador de escudo a la CA aumenta en +1 si su escudo es una rodela o un escudo ligero, o en +2 si es un escudo pesado o pavés."
+    },
+    {
+        "Key":  "EndlessDeadSiezeTheMomentLichProgression.Name",
+        "enGB":  "SiezeTheMoment",
+        "zhCN":  "抓准时机",
+        "deDE":  "Die Gelegenheit ergreifen",
+        "frFR":  "Saisir l’occasion",
+        "ruRU":  "Лови момент",
+        "esES":  "Aprovechar el momento"
+    },
+    {
+        "Key":  "EndlessDeadSiezeTheMomentLichProgression.Description",
+        "enGB":  "When an ally who also has this feat confirms a critical hit against an enemy you are threatening, you can make an attack of opportunity against that enemy.",
+        "zhCN":  "当同样拥有此专长的盟友对你正在威胁的敌人确认重击时，你可以对该名敌人发动一次借机攻击。",
+        "deDE":  "Bestätigt ein Verbündeter mit diesem Talent einen kritischen Treffer gegen einen von dir bedrohten Gegner, kannst du einen Gelegenheitsangriff gegen diesen Gegner ausführen.",
+        "frFR":  "Lorsqu’un allié qui possède ce don confirme un coup critique contre un ennemi que vous menacez, vous pouvez porter une attaque d’opportunité contre cet ennemi.",
+        "ruRU":  "Когда союзник с этой чертой подтверждает критический удар по врагу, которому вы угрожаете, вы можете совершить внеочередную атаку по этому врагу.",
+        "esES":  "Cuando un aliado con esta dote confirma un golpe crítico contra un enemigo al que amenazas, puedes realizar un ataque de oportunidad contra ese enemigo."
+    },
+    {
+        "Key":  "EndlessDeadTandemTripLichProgression.Name",
+        "enGB":  "TandemTrip",
+        "zhCN":  "接力绊摔",
+        "deDE":  "Gemeinsames Zu-Fall-Bringen",
+        "frFR":  "Croc-en-jambe en tandem",
+        "ruRU":  "Совместная подсечка",
+        "esES":  "Derribo en tándem"
+    },
+    {
+        "Key":  "EndlessDeadTandemTripLichProgression.Description",
+        "enGB":  "You know how to work together to defeat your enemies.Effect: When you attempt a trip combat maneuver against an enemy threatened by an ally who has this feat, roll twice and take the higher result.",
+        "zhCN":  "你们知道如何一起合作来打败你们的敌人。效果：当你尝试对被拥有本专长的盟友威胁的敌人施展绊摔战技时，掷骰两次并取较高的结果。",
+        "deDE":  "Versuchst du, einen Gegner zu Fall zu bringen, der von einem Verbündeten mit diesem Talent bedroht wird, würfelst du zweimal und verwendest das höhere Ergebnis.",
+        "frFR":  "Lorsque vous tentez de faire un croc-en-jambe à un ennemi menacé par un allié possédant ce don, lancez deux fois les dés et gardez le meilleur résultat.",
+        "ruRU":  "Когда вы пытаетесь подсечь врага, которому угрожает союзник с этой чертой, бросьте кость дважды и используйте лучший результат.",
+        "esES":  "Cuando intentes derribar a un enemigo amenazado por un aliado con esta dote, tira dos veces y usa el resultado más alto."
+    },
+    {
+        "Key":  "EndlessDeadVolleyFireFeatureLichProgression.Name",
+        "enGB":  "VolleyFireFeature",
+        "zhCN":  "群射",
+        "deDE":  "Salvenfeuer",
+        "frFR":  "Tir de volée",
+        "ruRU":  "Залповый огонь",
+        "esES":  "Fuego de salva"
+    },
+    {
+        "Key":  "EndlessDeadVolleyFireFeatureLichProgression.Description",
+        "enGB":  "You have trained to stand in a line of archers and rain arrows down upon your enemies.Effect: Since the end of your last turn, for each ally who has this feat and who has made a ranged attack against a target within 15 feet of your target, you gain a +1 bonus on ranged attack rolls, up to a maximum of +4.",
+        "zhCN":  "你曾训练过如何站在弓箭手的队列中，将箭雨射向你的敌人。效果：从你的上个回合结束时起，每个曾远程攻击过距离你的目标15英尺内的目标，且具有此专长的盟友，都能令你的远程攻击检定获得+1加值，最多+4。",
+        "deDE":  "Für jeden Verbündeten mit diesem Talent, der seit dem Ende deines letzten Zugs einen Fernkampfangriff auf ein Ziel innerhalb von 15 Fuß um dein Ziel ausgeführt hat, erhältst du +1 auf Fernkampfangriffswürfe, bis zu +4.",
+        "frFR":  "Vous gagnez un bonus de +1 aux jets d’attaque à distance par allié possédant ce don qui, depuis la fin de votre dernier tour, a effectué une attaque à distance contre une cible située à 4,50 m ou moins de la vôtre, jusqu’à +4.",
+        "ruRU":  "Вы получаете бонус +1 к броскам дальних атак за каждого союзника с этой чертой, который с конца вашего прошлого хода совершил дальнюю атаку по цели в пределах 15 футов от вашей цели. Максимальный бонус +4.",
+        "esES":  "Obtienes un bonificador de +1 a las tiradas de ataque a distancia por cada aliado con esta dote que, desde el final de tu último turno, haya realizado un ataque a distancia contra un objetivo situado a 15 pies o menos del tuyo, hasta un máximo de +4."
+    },
+  {
+      "Key":  "Helaes.Bleed.Name",
+      "zhCN":  "流血术",
+      "enGB":  "Bleed",
+      "ProcessTemplates":  false,
+      "deDE":  "Bluten",
+      "frFR":  "Hémorragie",
+      "esES":  "Hemorragia",
+      "ruRU":  "Кровотечение"
+  },
+  {
+      "Key":  "Helaes.Bleed.Text",
+      "zhCN":  "你射出一股负能量射线使目标的肉体撕裂流血，造成1点伤害并使目标陷入流血状态1D3轮（每轮结束时受到1D6伤害）。 强韧豁免成功可免除流血。",
+      "enGB":  "Make a ranged touch attack. On a hit, deal 1 point of damage. A failed Fortitude save causes 1d6 bleed damage each round for 1d3 rounds.",
+      "ProcessTemplates":  false,
+      "deDE":  "Führe einen Berührungsangriff auf Fernkampf aus. Bei einem Treffer verursachst du 1 Schadenspunkt. Misslingt der Zähigkeitswurf, erleidet das Ziel 1W6 Blutungsschaden pro Runde für 1W3 Runden.",
+      "frFR":  "Effectuez une attaque de contact à distance. En cas de réussite, vous infligez 1 point de dégâts. Si le jet de Vigueur échoue, la cible subit 1d6 dégâts de saignement par round pendant 1d3 rounds.",
+      "esES":  "Realiza un ataque de toque a distancia. Si impacta, inflige 1 punto de daño. Si falla la salvación de Fortaleza, el objetivo sufre 1d6 de daño por sangrado cada asalto durante 1d3 asaltos.",
+      "ruRU":  "Совершите дистанционную атаку касанием. При попадании цель получает 1 ед. урона. При провале спасброска Стойкости она получает 1к6 урона от кровотечения каждый раунд в течение 1к3 раундов."
+  },
+  {
+      "Key":  "Helaes.NegativeRay.Name",
+      "zhCN":  "负能射线",
+      "enGB":  "Negative Energy Ray",
+      "ProcessTemplates":  false,
+      "deDE":  "Strahl negativer Energie",
+      "frFR":  "Rayon d’énergie négative",
+      "esES":  "Rayo de energía negativa",
+      "ruRU":  "Луч негативной энергии"
+  },
+  {
+      "Key":  "Helaes.NegativeRay.Text",
+      "zhCN":  "你射出一道幽蓝的射线。远程接触攻击命中活物时，每施法者等级造成 1d6 负能量伤害（最高 5d6）。目标若未通过强韧豁免，还会每施法者等级受到 1 点力量伤害（最高 5 点）。命中不死生物时，它须进行意志豁免，失败便恐惧逃跑 1d4 轮，每施法者等级额外延长 1 轮。",
+      "enGB":  "A ray deals 1d6 negative energy damage per caster level (maximum 5d6). On a failed Fortitude save, a living target also takes 1 Strength damage per level (maximum 5). Undead instead flee for 1d4 rounds plus one round per level on a failed Will save.",
+      "ProcessTemplates":  false,
+      "deDE":  "Der Strahl verursacht 1W6 Schaden durch negative Energie pro Zauberstufe (maximal 5W6). Bei misslungenem Zähigkeitswurf erleidet ein lebendes Ziel zusätzlich 1 Punkt Stärkeschaden pro Stufe (maximal 5). Untote fliehen stattdessen bei misslungenem Willenswurf für 1W4 Runden plus eine Runde pro Stufe.",
+      "frFR":  "Le rayon inflige 1d6 dégâts d’énergie négative par niveau de lanceur (maximum 5d6). Si son jet de Vigueur échoue, une cible vivante subit aussi 1 point de dégâts de Force par niveau (maximum 5). Les morts-vivants fuient à la place pendant 1d4 rounds plus un round par niveau si leur jet de Volonté échoue.",
+      "esES":  "El rayo inflige 1d6 de daño de energía negativa por nivel de lanzador (máximo 5d6). Si falla la salvación de Fortaleza, una criatura viva sufre además 1 punto de daño a Fuerza por nivel (máximo 5). Los muertos vivientes huyen durante 1d4 asaltos más uno por nivel si fallan la salvación de Voluntad.",
+      "ruRU":  "Луч наносит 1к6 урона негативной энергией за уровень заклинателя (максимум 5к6). При провале спасброска Стойкости живая цель также получает 1 ед. урона Силе за уровень (максимум 5). Нежить вместо этого при провале спасброска Воли убегает на 1к4 раунда плюс один раунд за уровень."
+  },
+  {
+      "Key":  "Helaes.HuntersHowl.Name",
+      "zhCN":  "猎手怒嚎",
+      "enGB":  "Hunter’s Howl",
+      "ProcessTemplates":  false,
+      "deDE":  "Heulen des Jägers",
+      "frFR":  "Hurlement du chasseur",
+      "esES":  "Aullido del cazador",
+      "ruRU":  "Вой охотника"
+  },
+  {
+      "Key":  "Helaes.HuntersHowl.Text",
+      "zhCN":  "目标意志豁免失败后，你将其视为宿敌，对它的武器攻击和武器伤害检定获得取决于你宿敌能力的加值，持续每施法者等级 1 轮。如果目标已经是你的宿敌，它还会战栗相同时间。重复施放可以刷新持续时间。",
+      "enGB":  "On a failed Will save, treat the target as a favored enemy and gain a bonus on weapon attack and damage rolls against it based on your favored enemy ability for one round per caster level. An existing favored enemy is also shaken for the same duration. Recasting can refresh the duration.",
+      "ProcessTemplates":  false,
+      "deDE":  "Misslingt der Willenswurf, gilt das Ziel für eine Runde pro Zauberstufe als Erzfeind und du erhältst entsprechend deiner Erzfeindfähigkeit einen Bonus auf Waffenangriffs- und Schadenswürfe gegen es. Ein bestehender Erzfeind ist ebenso lange erschüttert. Erneutes Wirken kann die Dauer erneuern.",
+      "frFR":  "Si le jet de Volonté échoue, la cible est considérée comme un ennemi juré et vous bénéficiez du bonus de cette aptitude aux jets d’attaque et de dégâts avec une arme contre elle pendant un round par niveau de lanceur. Un ennemi déjà juré est aussi secoué pour la même durée. Relancer le sort peut renouveler la durée.",
+      "esES":  "Si falla la salvación de Voluntad, el objetivo cuenta como enemigo predilecto y obtienes el bonificador de esa aptitud a las tiradas de ataque y daño con armas contra él durante un asalto por nivel de lanzador. Si ya era un enemigo predilecto, también queda estremecido durante ese tiempo. Volver a lanzar el conjuro puede renovar la duración.",
+      "ruRU":  "При провале спасброска Воли цель считается избранным врагом на один раунд за уровень заклинателя. Вы получаете соответствующий бонус к броскам атаки и урона оружием против неё. Уже избранный враг также становится потрясённым на тот же срок. Повторное применение может обновить длительность."
+  },
+  {
+      "Key":  "Helaes.CorpseShape.Name",
+      "zhCN":  "尸体重塑",
+      "enGB":  "Sculpt Corpse",
+      "ProcessTemplates":  false,
+      "deDE":  "Leichnam formen",
+      "frFR":  "Sculpture de cadavre",
+      "esES":  "Esculpir cadáver",
+      "ruRU":  "Изменение тела"
+  },
+  {
+      "Key":  "Helaes.CorpseShape.Text",
+      "zhCN":  "通过一次冰冷的触摸，加上一个拥有足矣隐藏死亡之力的咒文，施法者能够重塑一具尸体，使其看上去像是另一个生物。\n使一个不死生物的体型增大或变小1级，如同使用了变巨术或缩小术。",
+      "enGB":  "Enlarge or reduce an undead creature by one size category, as enlarge or reduce person.",
+      "ProcessTemplates":  false,
+      "deDE":  "Vergrößere oder verkleinere einen Untoten um eine Größenkategorie, wie mit Person vergrößern oder Person verkleinern.",
+      "frFR":  "Agrandit ou réduit un mort-vivant d’une catégorie de taille, comme agrandissement ou rapetissement.",
+      "esES":  "Aumenta o reduce en una categoría el tamaño de un muerto viviente, como con agrandar o reducir persona.",
+      "ruRU":  "Увеличивает или уменьшает размер нежити на одну категорию, как заклинания увеличения или уменьшения гуманоида."
+  },
+  {
+      "Key":  "Helaes.HexVulnerability.Name",
+      "zhCN":  "巫术易伤",
+      "enGB":  "Hex Vulnerability",
+      "ProcessTemplates":  false,
+      "deDE":  "Anfälligkeit für Flüche",
+      "frFR":  "Vulnérabilité aux maléfices",
+      "esES":  "Vulnerabilidad a maleficios",
+      "ruRU":  "Уязвимость к порчам"
+  },
+  {
+      "Key":  "Helaes.HexVulnerability.Text",
+      "zhCN":  "目标生物变得特别容易重复遭受你的有害巫术侵害，即便你已经变得在一段时间内无法对目标使用某些特定巫术也是如此。例如，通常当你以一个生物为目标使用降祸巫术之后，在1天内无法对这个目标再次使用该巫术。但是在你向这个生物施放该法术之后，只要法术仍旧生效，你就能够反覆对它尝试使用降祸巫术。这个法术的结束对任何对生物已经生效或者正在持续生效的巫术没有影响。例如，若生物在第二次对抗降祸巫术的豁免中失败，那么它仍旧会在巫术正常的持续时间内被降祸，即便法术在巫术持续时间结束之前结束也是如此。\n每个在24小时内，进一步对目标重复施放的该法术，都会使目标在对抗法术的豁免检定中获得+4加值，并且对你使用该法术克服目标法术抗力的施法者等级检定产生-4减值。",
+      "enGB":  "For one round per level your harmful hexes can target this creature again. Will negates and spell resistance applies. Each earlier casting on this creature in the past 24 hours gives it +4 on the save and gives you −4 to spell penetration.",
+      "ProcessTemplates":  false,
+      "deDE":  "Eine Runde pro Stufe lang können deine schädlichen Hexereien diese Kreatur erneut als Ziel wählen. Ein Willenswurf verhindert den Effekt, und Zauberresistenz gilt. Jedes frühere Wirken auf dieses Ziel innerhalb von 24 Stunden gibt ihm +4 auf den Rettungswurf und dir −4 auf die Zauberdurchdringung.",
+      "frFR":  "Pendant un round par niveau, vos maléfices néfastes peuvent de nouveau cibler cette créature. Un jet de Volonté annule l’effet et la résistance à la magie s’applique. Chaque lancement antérieur sur elle dans les 24 dernières heures lui donne +4 au jet de sauvegarde et vous impose −4 à la pénétration des sorts.",
+      "esES":  "Durante un asalto por nivel, tus maleficios dañinos pueden volver a afectar a esta criatura. Voluntad niega el efecto y se aplica la resistencia a conjuros. Cada lanzamiento anterior sobre ella en las últimas 24 horas le concede +4 a la salvación y te impone −4 a la penetración de conjuros.",
+      "ruRU":  "В течение одного раунда за уровень ваши вредоносные порчи могут вновь выбирать это существо целью. Спасбросок Воли отменяет эффект, сопротивление магии применяется. Каждое предыдущее применение к этой цели за последние 24 часа даёт ей +4 к спасброску, а вам −4 к пробиванию сопротивления магии."
+  },
+  {
+      "Key":  "Helaes.GentleRepose.Name",
+      "zhCN":  "遗体防腐",
+      "enGB":  "Gentle Repose",
+      "ProcessTemplates":  false,
+      "deDE":  "Sanfte Ruhe",
+      "frFR":  "Doux repos",
+      "esES":  "Apacible descanso",
+      "ruRU":  "Тихий покой"
+  },
+  {
+      "Key":  "Helaes.GentleRepose.Text",
+      "zhCN":  "你对一个死去生物的遗骸进行了防腐处理，这样处理可以有效的延长复活死者的时间限制，使一个亡灵召唤生物的持续时间增加每施法者等级1分钟。",
+      "enGB":  "Extend the remaining duration of one summoned undead creature by one minute per caster level.",
+      "ProcessTemplates":  false,
+      "deDE":  "Verlängert die verbleibende Dauer eines beschworenen Untoten um eine Minute pro Zauberstufe.",
+      "frFR":  "Prolonge la durée restante d’un mort-vivant convoqué d’une minute par niveau de lanceur.",
+      "esES":  "Prolonga la duración restante de un muerto viviente convocado en un minuto por nivel de lanzador.",
+      "ruRU":  "Продлевает оставшееся время существования одной призванной нежити на минуту за уровень заклинателя."
+  },
+  {
+      "Key":  "Helaes.UndeadRage.Name",
+      "zhCN":  "死灵狂暴术",
+      "enGB":  "Undead Rage",
+      "ProcessTemplates":  false,
+      "deDE":  "Wut der Untoten",
+      "frFR":  "Rage des morts-vivants",
+      "esES":  "Furia de los muertos vivientes",
+      "ruRU":  "Ярость нежити"
+  },
+  {
+      "Key":  "Helaes.UndeadRage.Text",
+      "zhCN":  "该法术的功能如同狂暴术一般，使不死生物获得和野蛮人狂暴相同的力量，此法术依靠死灵术的能量驱使它们而非依靠情绪。每个受影响的不死生物都会在力量和魅力上获得+2亵渎加值，意志豁免获得+1亵渎加值，并且AC受到-2减值。",
+      "enGB":  "Undead allies in a 30-foot burst gain +2 profane Strength and Charisma, +1 profane Will, and −2 AC for one round per level.",
+      "ProcessTemplates":  false,
+      "deDE":  "Verbündete Untote im Radius von 30 Fuß erhalten für eine Runde pro Stufe unheilige Boni von +2 auf Stärke und Charisma und +1 auf Willenswürfe sowie −2 auf die RK.",
+      "frFR":  "Les morts-vivants alliés dans un rayon de 30 pieds gagnent des bonus impies de +2 en Force et Charisme et de +1 aux jets de Volonté, et subissent −2 à la CA pendant un round par niveau.",
+      "esES":  "Los muertos vivientes aliados en un radio de 30 pies obtienen bonificadores profanos de +2 a Fuerza y Carisma y +1 a Voluntad, y sufren −2 a la CA durante un asalto por nivel.",
+      "ruRU":  "Союзная нежить в радиусе 30 футов получает нечестивые бонусы +2 к Силе и Харизме и +1 к спасброскам Воли, а также штраф −2 к КБ на один раунд за уровень."
+  },
+  {
+      "Key":  "Helaes.HoldUndead.Name",
+      "zhCN":  "死灵定身术",
+      "enGB":  "Hold Undead",
+      "ProcessTemplates":  false,
+      "deDE":  "Untote festhalten",
+      "frFR":  "Immobilisation de mort-vivant",
+      "esES":  "Inmovilizar muertos vivientes",
+      "ruRU":  "Удержание нежити"
+  },
+  {
+      "Key":  "Helaes.HoldUndead.Text",
+      "zhCN":  "该法术能够让意志豁免失败的目标不死生物无法行动。如果法术成功，在1轮/级的时间内不死生物都会动弹不得陷入麻痹状态，效果类似于‘人类定身术 ’作用于活物的效果。",
+      "enGB":  "Paralyze one undead creature for one round per caster level. Will negates.",
+      "ProcessTemplates":  false,
+      "deDE":  "Lähmt einen Untoten für eine Runde pro Zauberstufe. Ein Willenswurf verhindert den Effekt.",
+      "frFR":  "Paralyse un mort-vivant pendant un round par niveau de lanceur. Un jet de Volonté annule l’effet.",
+      "esES":  "Paraliza a un muerto viviente durante un asalto por nivel de lanzador. Voluntad niega el efecto.",
+      "ruRU":  "Парализует одну нежить на один раунд за уровень заклинателя. Спасбросок Воли отменяет эффект."
+  },
+  {
+      "Key":  "Helaes.HowlingAgony.Name",
+      "zhCN":  "惨嚎剧痛",
+      "enGB":  "Howling Agony",
+      "ProcessTemplates":  false,
+      "deDE":  "Heulende Qual",
+      "frFR":  "Agonie hurlante",
+      "esES":  "Agonía aullante",
+      "ruRU":  "Вопль агонии"
+  },
+  {
+      "Key":  "Helaes.HowlingAgony.Text",
+      "zhCN":  "对目标的身体造成极度的疼痛。因为剧痛，受术者在AC、攻击检定、近战伤害检定以及反射豁免检定上受到-2减值，并且必须在施法时进行专注检定,DC等于该法术DC。强韧豁免检定成功则无效。",
+      "enGB":  "For one round per level the target takes −2 AC, attacks, melee damage and Reflex saves, and must concentrate against the spell DC to cast a spell. Fortitude negates.",
+      "ProcessTemplates":  false,
+      "deDE":  "Eine Runde pro Stufe lang erleidet das Ziel −2 auf RK, Angriffe, Nahkampfschaden und Reflexwürfe. Zum Zaubern muss es einen Konzentrationswurf gegen den SG des Zaubers bestehen. Ein Zähigkeitswurf verhindert den Effekt.",
+      "frFR":  "Pendant un round par niveau, la cible subit −2 à la CA, aux attaques, aux dégâts de corps à corps et aux jets de Réflexes. Pour lancer un sort, elle doit réussir un test de concentration contre le DD de ce sortilège. Un jet de Vigueur annule l’effet.",
+      "esES":  "Durante un asalto por nivel, el objetivo sufre −2 a la CA, ataques, daño cuerpo a cuerpo y salvaciones de Reflejos. Para lanzar un conjuro debe superar una prueba de concentración contra la CD de este hechizo. Fortaleza niega el efecto.",
+      "ruRU":  "В течение одного раунда за уровень цель получает −2 к КБ, атакам, урону в ближнем бою и спасброскам Реакции. Для сотворения заклинаний она должна пройти проверку концентрации против СЛ этого заклинания. Спасбросок Стойкости отменяет эффект."
+  },
+  {
+      "Key":  "Helaes.SandsOfTime.Name",
+      "zhCN":  "时之沙",
+      "enGB":  "Sands of Time",
+      "ProcessTemplates":  false,
+      "deDE":  "Sand der Zeit",
+      "frFR":  "Sables du temps",
+      "esES":  "Arenas del tiempo",
+      "ruRU":  "Пески времени"
+  },
+  {
+      "Key":  "Helaes.SandsOfTime.Text",
+      "zhCN":  "你暂时性的使目标老化，让它立刻进入下一个年龄阶段，并且在接下来两回合进入下一个年龄阶段。目标会立刻获得年龄相应的力量、敏捷与体质罚值，不过不会获得任何相应的加值。一个年龄未知的生物会默认被法术推行到中年阶段。\n中年：力量、敏捷、体质承受-1减值\n老年：力量、敏捷、体质承受-3减值\n暮年：力量、敏捷、体质承受-6减值\n如果你把该法术施放在一件物体、构装或亡灵生物身上，它会受到3d6加上施法者等级点伤害 (最多+15)，就好像它随着时间而受到风化和腐蚀一样。",
+      "enGB":  "For ten minutes per level, the target ages one category immediately and one more on each of the next two rounds. Strength, Dexterity and Constitution take penalties of 1, 3 and 6. Objects, constructs and undead take 3d6 + caster level damage (maximum +15) instead.",
+      "ProcessTemplates":  false,
+      "deDE":  "Für zehn Minuten pro Stufe altert das Ziel sofort um eine Alterskategorie und in den nächsten zwei Runden um je eine weitere. Stärke, Geschicklichkeit und Konstitution erleiden Abzüge von 1, 3 und 6. Gegenstände, Konstrukte und Untote erleiden stattdessen 3W6 Schaden plus Zauberstufe (maximal +15).",
+      "frFR":  "Pendant dix minutes par niveau, la cible vieillit immédiatement d’une catégorie d’âge, puis d’une catégorie supplémentaire à chacun des deux rounds suivants. La Force, la Dextérité et la Constitution subissent des malus de 1, 3 et 6. Les objets, créatures artificielles et morts-vivants subissent à la place 3d6 dégâts + le niveau de lanceur (maximum +15).",
+      "esES":  "Durante diez minutos por nivel, el objetivo envejece una categoría al instante y otra en cada uno de los dos asaltos siguientes. Fuerza, Destreza y Constitución sufren penalizadores de 1, 3 y 6. Los objetos, constructos y muertos vivientes sufren en su lugar 3d6 de daño más el nivel de lanzador (máximo +15).",
+      "ruRU":  "На десять минут за уровень цель немедленно стареет на одну возрастную категорию, а в каждый из двух следующих раундов — ещё на одну. Штрафы к Силе, Ловкости и Телосложению составляют 1, 3 и 6. Предметы, конструкты и нежить вместо этого получают 3к6 урона плюс уровень заклинателя (максимум +15)."
+  },
+  {
+      "Key":  "Helaes.NegativeEruption.Name",
+      "zhCN":  "负能喷涌",
+      "enGB":  "Negative Energy Eruption",
+      "ProcessTemplates":  false,
+      "deDE":  "Ausbruch negativer Energie",
+      "frFR":  "Éruption d’énergie négative",
+      "esES":  "Erupción de energía negativa",
+      "ruRU":  "Всплеск негативной энергии"
+  },
+  {
+      "Key":  "Helaes.NegativeEruption.Text",
+      "zhCN":  "施法者使负能量在空间中翻涌，在影响区域内的所有生物将受到每施法者等级1D6的负向能量伤害，上限10D6。同时对影响区域内的所有生物造成每4个施法者等级1点力量伤害。若生物意志豁免成功则免除力量伤害，并且伤害减半。\n区域中的不死生物不受此影响并且此法术还将对它们产生等量的治疗而非伤害效果，并且不死生物的力量获得每4个施法者等级1点的污邪加值。 力量加值持续 1 轮/施法者等级。",
+      "enGB":  "In a 30-foot burst deal 1d6 negative energy damage per level (maximum 10d6) and 1 Strength damage per four levels. Will halves the damage and negates the Strength damage. Undead are healed instead and gain the same amount as a profane Strength bonus. The Strength bonus lasts one round per caster level.",
+      "ProcessTemplates":  false,
+      "deDE":  "Im Radius von 30 Fuß verursacht der Ausbruch 1W6 Schaden durch negative Energie pro Stufe (maximal 10W6) und 1 Punkt Stärkeschaden je vier Stufen. Ein Willenswurf halbiert den Schaden und verhindert den Stärkeschaden. Untote werden stattdessen geheilt und erhalten einen unheiligen Stärkebonus in Höhe des Stärkeschadens für eine Runde pro Zauberstufe.",
+      "frFR":  "Dans un rayon de 30 pieds, inflige 1d6 dégâts d’énergie négative par niveau (maximum 10d6) et 1 point de dégâts de Force par tranche de quatre niveaux. Un jet de Volonté réduit les dégâts de moitié et annule les dégâts de Force. Les morts-vivants sont soignés et reçoivent à la place un bonus impie de Force égal aux dégâts de Force pendant un round par niveau de lanceur.",
+      "esES":  "En un radio de 30 pies, inflige 1d6 de daño de energía negativa por nivel (máximo 10d6) y 1 punto de daño a Fuerza por cada cuatro niveles. Voluntad reduce el daño a la mitad y niega el daño a Fuerza. Los muertos vivientes se curan y obtienen en su lugar un bonificador profano a Fuerza igual al daño a Fuerza durante un asalto por nivel de lanzador.",
+      "ruRU":  "В радиусе 30 футов наносит 1к6 урона негативной энергией за уровень (максимум 10к6) и 1 ед. урона Силе за каждые четыре уровня. Спасбросок Воли вдвое уменьшает урон и отменяет урон Силе. Нежить вместо этого исцеляется и получает нечестивый бонус к Силе, равный урону Силе, на один раунд за уровень заклинателя."
+  },
+  {
+      "Key":  "Helaes.DoomAura.Name",
+      "zhCN":  "毁灭灵气",
+      "enGB":  "Aura of Doom",
+      "ProcessTemplates":  false,
+      "deDE":  "Aura des Unheils",
+      "frFR":  "Aura de fatalité",
+      "esES":  "Aura de perdición",
+      "ruRU":  "Аура погибели"
+  },
+  {
+      "Key":  "Helaes.DoomAura.Text",
+      "zhCN":  "每施法者等级10分钟内，进入施法者自身20英尺范围内的非友方生物必须进行一次意志豁免检定，失败将进入战栗状态，豁免成功则无效。一旦生物离开此区域之后再次进入，必须再次进行豁免检定以避免受到效果影响。",
+      "enGB":  "For ten minutes per level, non-allies entering the 20-foot aura must save against Will or become shaken until they leave. Re-entering triggers a new save.",
+      "ProcessTemplates":  false,
+      "deDE":  "Zehn Minuten pro Stufe lang müssen Nichtverbündete beim Betreten der 20-Fuß-Aura einen Willenswurf bestehen oder bleiben bis zum Verlassen erschüttert. Erneutes Betreten löst einen neuen Wurf aus.",
+      "frFR":  "Pendant dix minutes par niveau, les non-alliés entrant dans l’aura de 20 pieds doivent réussir un jet de Volonté ou rester secoués jusqu’à leur sortie. Chaque nouvelle entrée déclenche un nouveau jet.",
+      "esES":  "Durante diez minutos por nivel, quienes no sean aliados deben superar una salvación de Voluntad al entrar en el aura de 20 pies o quedar estremecidos hasta salir. Volver a entrar exige otra salvación.",
+      "ruRU":  "В течение десяти минут за уровень существа, не являющиеся союзниками, при входе в ауру радиусом 20 футов совершают спасбросок Воли. При провале они потрясены до выхода из ауры. Повторный вход требует нового спасброска."
+  },
+  {
+      "Key":  "Helaes.ShadowProjection.Name",
+      "zhCN":  "幽影躯体",
+      "enGB":  "Shadow Projection",
+      "ProcessTemplates":  false,
+      "deDE":  "Schattenprojektion",
+      "frFR":  "Projection d’ombre",
+      "esES":  "Proyección sombría",
+      "ruRU":  "Теневая проекция"
+  },
+  {
+      "Key":  "Helaes.ShadowProjection.Text",
+      "zhCN":  "当你施放这个法术，你将自己的生命能量和灵魂注入你自己的影子，使其获得生命，可以像一个不死生物幽影一样包裹着你独立活动。你的物理身体将会昏迷，而你的意识投射在幽影里。\n当你投射在你的影子中，你获得幽影的黑暗视觉、防护能力、飞行速度、种族隐匿能力和力量伤害攻击。\n你的影子使用你自己的生命骰和生命值。\n幽影拥有不死生物类别，并且可以如同一个不死生物一般被超度或正负能量影响。\n如果你的投影幽影被杀害，你回到你的身体并且HP降为-1。\n持续时间1轮/级",
+      "enGB":  "Your body falls unconscious. You control a shadow with your hit dice and hit points for one round per caster level. If it is killed, you return to your body at −1 HP.",
+      "ProcessTemplates":  false,
+      "deDE":  "Dein Körper wird bewusstlos. Eine Runde pro Zauberstufe kontrollierst du einen Schatten mit deinen Trefferwürfeln und Trefferpunkten. Wird er getötet, kehrst du mit −1 TP in deinen Körper zurück.",
+      "frFR":  "Votre corps perd connaissance. Vous contrôlez une ombre possédant vos dés de vie et points de vie pendant un round par niveau de lanceur. Si elle est tuée, vous regagnez votre corps avec −1 PV.",
+      "esES":  "Tu cuerpo queda inconsciente. Controlas una sombra con tus dados de golpe y puntos de golpe durante un asalto por nivel de lanzador. Si la matan, vuelves a tu cuerpo con −1 PG.",
+      "ruRU":  "Ваше тело теряет сознание. Вы управляете тенью с вашими костями и очками здоровья в течение одного раунда за уровень заклинателя. Если тень убита, вы возвращаетесь в своё тело с −1 ОЗ."
+  },
+  {
+      "Key":  "Helaes.PlagueStrike.Name",
+      "zhCN":  "瘟疫打击",
+      "enGB":  "Plague Strike",
+      "ProcessTemplates":  false,
+      "deDE":  "Seuchenschlag",
+      "frFR":  "Frappe pestilentielle",
+      "esES":  "Golpe pestilente",
+      "ruRU":  "Чумной удар"
+  },
+  {
+      "Key":  "Helaes.PlagueStrike.Text",
+      "zhCN":  "使目标的天生武器对强韧豁免失败的活物造成腐热症，感染腐热症的活物每轮必须进行1次强韧豁免，失败将造成1点体质伤害并且疲劳，DC为10+1/2受术者等级+受术者体质调整值，若受术者再次命中针对已疲劳的活物则造成力竭。 连续两轮通过强韧豁免可以痊愈。",
+      "enGB":  "For one hour per level the subject’s natural attacks can infect a living target. Each round a failed Fortitude save deals 1 Constitution damage and fatigues the victim. Hitting a fatigued victim can exhaust it. The disease DC is 10 + half the subject’s level + its Constitution modifier. Two consecutive successful saves end the infection.",
+      "ProcessTemplates":  false,
+      "deDE":  "Eine Stunde pro Stufe lang können die natürlichen Angriffe des Empfängers lebende Ziele infizieren. Jede Runde verursacht ein misslungener Zähigkeitswurf 1 Punkt Konstitutionsschaden und macht das Opfer müde. Ein Treffer gegen ein müdes Opfer kann es erschöpfen. Der SG beträgt 10 + halbe Stufe des Empfängers + sein Konstitutionsmodifikator. Zwei aufeinanderfolgende erfolgreiche Rettungswürfe beenden die Infektion.",
+      "frFR":  "Pendant une heure par niveau, les attaques naturelles du bénéficiaire peuvent infecter une cible vivante. À chaque round, un jet de Vigueur raté inflige 1 point de dégâts de Constitution et fatigue la victime. Toucher une victime fatiguée peut l’épuiser. Le DD est de 10 + la moitié du niveau du bénéficiaire + son modificateur de Constitution. Deux sauvegardes réussies de suite mettent fin à l’infection.",
+      "esES":  "Durante una hora por nivel, los ataques naturales del beneficiario pueden infectar a un objetivo vivo. Cada asalto, una salvación de Fortaleza fallida inflige 1 punto de daño a Constitución y fatiga a la víctima. Golpear a una víctima fatigada puede dejarla exhausta. La CD es 10 + la mitad del nivel del beneficiario + su modificador de Constitución. Dos salvaciones consecutivas superadas ponen fin a la infección.",
+      "ruRU":  "В течение часа за уровень естественные атаки получателя могут заражать живые цели. Каждый раунд при провале спасброска Стойкости жертва получает 1 ед. урона Телосложению и утомляется. Удар по утомлённой жертве может вызвать истощение. СЛ болезни равна 10 + половина уровня получателя + его модификатор Телосложения. Два успешных спасброска подряд прекращают заражение."
+  },
+  {
+      "Key":  "Helaes.Suffocation.Name",
+      "zhCN":  "窒息术",
+      "enGB":  "Suffocation",
+      "ProcessTemplates":  false,
+      "deDE":  "Ersticken",
+      "frFR":  "Suffocation",
+      "esES":  "Asfixia",
+      "ruRU":  "Удушье"
+  },
+  {
+      "Key":  "Helaes.Suffocation.Text",
+      "zhCN":  "这个法术会从受害者的肺部抽出所有空气，迅速使其窒息。目标可以用强韧检定尝试抵抗法术效果，如果成功，它只会恍惚一轮但可以开始正常呼吸。如果失败，它将会立刻窒息-摔倒并昏迷。下一轮，目标生命值降低至1并陷入濒死。再下一轮，目标死亡。\n每一轮，目标若强韧检定成功都可以推迟该轮的法术效果，目标每次失败的强韧检定都会导致陷入下一步状态从而进一步窒息。这个法术只会影响那些需要呼吸的活物。",
+      "enGB":  "A breathing living creature that saves is staggered for one round. On a failure it falls prone and unconscious. Subsequent failures reduce its HP to 1, then kill it. A successful save delays the next stage. Duration three rounds.",
+      "ProcessTemplates":  false,
+      "deDE":  "Eine lebende, atmende Kreatur, die den Rettungswurf besteht, ist eine Runde lang wankend. Misslingt der Wurf, stürzt sie zu Boden und wird bewusstlos. Weitere Fehlschläge senken ihre TP zuerst auf 1 und töten sie dann. Ein erfolgreicher Rettungswurf verzögert die nächste Stufe. Dauer: drei Runden.",
+      "frFR":  "Une créature vivante qui respire et réussit son jet de sauvegarde est chancelante pendant un round. En cas d’échec, elle tombe à terre et perd connaissance. Les échecs suivants réduisent ses PV à 1, puis la tuent. Une sauvegarde réussie retarde l’étape suivante. Durée : trois rounds.",
+      "esES":  "Una criatura viva que respira y supera la salvación queda grogui durante un asalto. Si falla, cae derribada e inconsciente. Los fallos posteriores reducen sus PG a 1 y luego la matan. Una salvación superada retrasa la siguiente fase. Duración: tres asaltos.",
+      "ruRU":  "Дышащее живое существо при успешном спасброске становится ошеломлённым на один раунд. При провале оно падает ничком и теряет сознание. Следующие провалы сначала снижают его ОЗ до 1, а затем убивают. Успешный спасбросок откладывает следующую стадию. Длительность: три раунда."
+  },
+  {
+      "Key":  "Helaes.Grow",
+      "zhCN":  "尸体重塑·变巨",
+      "enGB":  "Sculpt Corpse — Enlarge",
+      "ProcessTemplates":  false,
+      "deDE":  "Leichnam formen – Vergrößern",
+      "frFR":  "Sculpture de cadavre — Agrandir",
+      "esES":  "Esculpir cadáver: agrandar",
+      "ruRU":  "Изменение тела — увеличение"
+  },
+  {
+      "Key":  "Helaes.Shrink",
+      "zhCN":  "尸体重塑·缩小",
+      "enGB":  "Sculpt Corpse — Reduce",
+      "ProcessTemplates":  false,
+      "deDE":  "Leichnam formen – Verkleinern",
+      "frFR":  "Sculpture de cadavre — Réduire",
+      "esES":  "Esculpir cadáver: reducir",
+      "ruRU":  "Изменение тела — уменьшение"
+  },
+  {
+      "Key":  "Helaes.Legacy",
+      "zhCN":  "打击死灵",
+      "enGB":  "Strike Undead",
+      "ProcessTemplates":  false,
+      "deDE":  "Untote treffen",
+      "frFR":  "Frappe contre les morts-vivants",
+      "esES":  "Golpear muertos vivientes",
+      "ruRU":  "Удар по нежити"
+  },
+  {
+      "Key":  "Helaes.UndeadOnly",
+      "zhCN":  "仅限不死生物",
+      "enGB":  "Requires an undead creature",
+      "ProcessTemplates":  false,
+      "deDE":  "Erfordert einen Untoten",
+      "frFR":  "Nécessite un mort-vivant",
+      "esES":  "Requiere un muerto viviente",
+      "ruRU":  "Требуется нежить"
+  },
+  {
+      "Key":  "Helaes.SummonOnly",
+      "zhCN":  "仅限有剩余时限的亡灵召唤物",
+      "enGB":  "Requires a temporary undead summon",
+      "ProcessTemplates":  false,
+      "deDE":  "Erfordert einen vorübergehend beschworenen Untoten",
+      "frFR":  "Nécessite un mort-vivant convoqué temporairement",
+      "esES":  "Requiere un muerto viviente convocado temporalmente",
+      "ruRU":  "Требуется временно призванная нежить"
+  },
+  {
+      "Key":  "Helaes.BreathingOnly",
+      "zhCN":  "仅限需要呼吸的活物",
+      "enGB":  "Requires a living creature that breathes",
+      "ProcessTemplates":  false,
+      "deDE":  "Erfordert eine lebende, atmende Kreatur",
+      "frFR":  "Nécessite une créature vivante qui respire",
+      "esES":  "Requiere una criatura viva que respire",
+      "ruRU":  "Требуется живое дышащее существо"
+  },
+  {
+      "Key":  "Helaes.AlreadyProjected",
+      "zhCN":  "已有幽影躯体",
+      "enGB":  "A shadow projection is already active",
+      "ProcessTemplates":  false,
+      "deDE":  "Eine Schattenprojektion ist bereits aktiv",
+      "frFR":  "Une projection d’ombre est déjà active",
+      "esES":  "Ya hay una proyección sombría activa",
+      "ruRU":  "Теневая проекция уже действует"
+  },
+  {
+      "Key":  "Helaes.OldText",
+      "zhCN":  "远程接触命中不死生物造成 1d6 正能量伤害。",
+      "enGB":  "A ranged touch attack deals 1d6 positive energy damage to an undead creature.",
+      "ProcessTemplates":  false,
+      "deDE":  "Ein Berührungsangriff auf Fernkampf verursacht einem Untoten 1W6 Schaden durch positive Energie.",
+      "frFR":  "Une attaque de contact à distance inflige 1d6 dégâts d’énergie positive à un mort-vivant.",
+      "esES":  "Un ataque de toque a distancia inflige 1d6 de daño de energía positiva a un muerto viviente.",
+      "ruRU":  "Дистанционная атака касанием наносит нежити 1к6 урона позитивной энергией."
+  },
+  {
+      "Key":  "Helaes.Bleed.Duration",
+      "zhCN":  "流血持续 1d3 轮",
+      "enGB":  "Bleeding lasts 1d3 rounds",
+      "ProcessTemplates":  false,
+      "deDE":  "Blutung dauert 1W3 Runden",
+      "frFR":  "Le saignement dure 1d3 rounds",
+      "esES":  "El sangrado dura 1d3 asaltos",
+      "ruRU":  "Кровотечение длится 1к3 раунда"
+  },
+  {
+      "Key":  "Helaes.NegativeRay.Save",
+      "zhCN":  "活物强韧部分，不死生物意志无效",
+      "enGB":  "Fortitude partial (living), Will negates (undead)",
+      "ProcessTemplates":  false,
+      "deDE":  "Zähigkeit teilweise (Lebende), Willen verhindert (Untote)",
+      "frFR":  "Vigueur partiel (vivants), Volonté annule (morts-vivants)",
+      "esES":  "Fortaleza parcial (vivos), Voluntad niega (muertos vivientes)",
+      "ruRU":  "Стойкость частично (живые), Воля отменяет (нежить)"
+  },
+  {
+      "Key":  "Helaes.Suffocation.Duration",
+      "zhCN":  "3 轮",
+      "enGB":  "3 rounds",
+      "ProcessTemplates":  false,
+      "deDE":  "3 Runden",
+      "frFR":  "3 rounds",
+      "esES":  "3 asaltos",
+      "ruRU":  "3 раунда"
+  },
+  {
+      "Key":  "Helaes.ControlUndead.Name",
+      "zhCN":  "操纵死灵",
+      "enGB":  "Control Undead",
+      "ProcessTemplates":  false,
+      "deDE":  "Untote kontrollieren",
+      "frFR":  "Contrôle des morts-vivants",
+      "esES":  "Controlar muertos vivientes",
+      "ruRU":  "Подчинение нежити"
+  },
+  {
+      "Key":  "Helaes.ControlUndead.Text",
+      "zhCN":  "以一个标准动作操纵一个不死生物。目标意志豁免失败后听从你的指挥，持续每施法者等级 1 小时。你获得「解除操纵」，可以提前释放指定目标。",
+      "enGB":  "As a standard action, take direct control of one undead creature for 1 hour per caster level on a failed Will save. Use Release Control to free a creature early.",
+      "ProcessTemplates":  false,
+      "deDE":  "Als Standardaktion übernimmst du bei einem misslungenen Willenswurf für eine Stunde pro Zauberstufe die direkte Kontrolle über einen Untoten. Verwende Kontrolle aufheben, um ihn vorzeitig freizugeben.",
+      "frFR":  "Par une action simple, prenez le contrôle direct d’un mort-vivant pendant une heure par niveau de lanceur s’il rate son jet de Volonté. Utilisez Libérer du contrôle pour le libérer plus tôt.",
+      "esES":  "Como acción estándar, toma el control directo de un muerto viviente durante una hora por nivel de lanzador si falla la salvación de Voluntad. Usa Liberar del control para soltarlo antes.",
+      "ruRU":  "Стандартным действием вы получаете прямой контроль над одной нежитью на час за уровень заклинателя, если она проваливает спасбросок Воли. Используйте «Освободить от контроля», чтобы отпустить её раньше."
+  },
+  {
+      "Key":  "Helaes.ReleaseControl.Name",
+      "zhCN":  "解除操纵",
+      "enGB":  "Release Control",
+      "ProcessTemplates":  false,
+      "deDE":  "Kontrolle aufheben",
+      "frFR":  "Libérer du contrôle",
+      "esES":  "Liberar del control",
+      "ruRU":  "Освободить от контроля"
+  },
+  {
+      "Key":  "Helaes.ReleaseControl.Text",
+      "zhCN":  "以自由动作结束你对指定不死生物的操纵。",
+      "enGB":  "As a free action, release one undead creature under your control.",
+      "ProcessTemplates":  false,
+      "deDE":  "Gib als freie Aktion einen Untoten unter deiner Kontrolle frei.",
+      "frFR":  "Par une action libre, libérez un mort-vivant sous votre contrôle.",
+      "esES":  "Como acción gratuita, libera a un muerto viviente bajo tu control.",
+      "ruRU":  "Свободным действием освободите одну нежить под вашим контролем."
+  },
+  {
+      "Key":  "Helaes.OwnControlOnly",
+      "zhCN":  "需要一个正受你操纵的不死生物。",
+      "enGB":  "Requires an undead creature under your control.",
+      "ProcessTemplates":  false,
+      "deDE":  "Erfordert einen Untoten unter deiner Kontrolle.",
+      "frFR":  "Nécessite un mort-vivant sous votre contrôle.",
+      "esES":  "Requiere un muerto viviente bajo tu control.",
+      "ruRU":  "Требуется нежить под вашим контролем."
+  },
+  {
+      "Key":  "Helaes.DeathSymbol.Name",
+      "zhCN":  "死亡徽记",
+      "enGB":  "Symbol of Death",
+      "ProcessTemplates":  false,
+      "deDE":  "Symbol des Todes",
+      "frFR":  "Symbole de mort",
+      "esES":  "Símbolo de muerte",
+      "ruRU":  "Символ смерти"
+  },
+  {
+      "Key":  "Helaes.DeathSymbol.Text",
+      "zhCN":  "在指定地点刻下符文。敌人接近至 3 尺内时将其触发。符文可等待每施法者等级 10 分钟，触发后另发光每施法者等级 10 分钟。光芒覆盖 60 尺半径。其中当前生命值不高于 150 的生物必须通过强韧豁免，否则立即死亡。友方同样受影响。每个生物对同一枚徽记只检定一次。",
+      "enGB":  "Inscribe a rune that waits for up to 10 minutes per caster level. An enemy within 3 feet triggers it. The symbol then shines for 10 minutes per caster level. Within 60 feet, a creature at 150 current HP or fewer must make a Fortitude save or die. Allies are also affected. Each creature saves once per symbol.",
+      "ProcessTemplates":  false,
+      "deDE":  "Zeichne eine Rune, die bis zu zehn Minuten pro Zauberstufe auf ihre Auslösung wartet. Ein Feind im Umkreis von 3 Fuß löst sie aus. Das Symbol leuchtet dann zehn Minuten pro Zauberstufe. Im Radius von 60 Fuß müssen Kreaturen mit höchstens 150 aktuellen TP einen Zähigkeitswurf bestehen oder sterben. Auch Verbündete sind betroffen. Jede Kreatur würfelt einmal pro Symbol.",
+      "frFR":  "Inscrivez une rune qui attend jusqu’à dix minutes par niveau de lanceur. Un ennemi à 3 pieds ou moins la déclenche. Le symbole brille alors dix minutes par niveau de lanceur. Dans un rayon de 60 pieds, toute créature disposant de 150 PV actuels ou moins doit réussir un jet de Vigueur ou mourir. Les alliés sont aussi affectés. Chaque créature effectue un jet par symbole.",
+      "esES":  "Inscribe una runa que espera hasta diez minutos por nivel de lanzador. Un enemigo a 3 pies o menos la activa. El símbolo brilla entonces diez minutos por nivel de lanzador. En un radio de 60 pies, toda criatura con 150 PG actuales o menos debe superar una salvación de Fortaleza o morir. También afecta a aliados. Cada criatura realiza una salvación por símbolo.",
+      "ruRU":  "Начертите руну, которая ждёт срабатывания до десяти минут за уровень заклинателя. Её активирует враг в пределах 3 футов. После этого символ светится десять минут за уровень заклинателя. В пределах 60 футов существо с текущим запасом не более 150 ОЗ должно пройти спасбросок Стойкости или погибнуть. Эффект действует и на союзников. Каждое существо совершает один спасбросок на символ."
+  },
+  {
+      "Key":  "Helaes.MassSuffocation.Name",
+      "zhCN":  "群体窒息术",
+      "enGB":  "Mass Suffocation",
+      "ProcessTemplates":  false,
+      "deDE":  "Massen-Ersticken",
+      "frFR":  "Suffocation de groupe",
+      "esES":  "Asfixia en masa",
+      "ruRU":  "Массовое удушье"
+  },
+  {
+      "Key":  "Helaes.MassSuffocation.Text",
+      "zhCN":  "抽去指定地点周围 30 尺内所有需要呼吸的敌对活物肺中的空气。每个目标分别进行强韧豁免。成功则恍惚 1 轮，失败则倒地并昏迷，此后每轮进行强韧豁免。后续第一次失败使生命值降至 1，第二次失败即死亡。每次成功都将下一阶段推迟一轮。持续每施法者等级 1 轮。",
+      "enGB":  "Remove the air from every breathing enemy within 30 feet of the chosen point. Each makes a Fortitude save. Success staggers it for 1 round. Failure leaves it prone and unconscious for up to 1 round per caster level. It saves again each round. The first subsequent failure reduces its HP to 1 and the second kills it. Each successful save delays the next stage.",
+      "ProcessTemplates":  false,
+      "deDE":  "Entziehe allen atmenden Feinden im Umkreis von 30 Fuß um den gewählten Punkt die Luft. Jeder legt einen Zähigkeitswurf ab. Bei Erfolg ist er eine Runde wankend, bei Misserfolg liegt er bis zu eine Runde pro Zauberstufe bewusstlos am Boden. Er würfelt jede Runde erneut. Der erste weitere Fehlschlag senkt seine TP auf 1, der zweite tötet ihn. Jeder Erfolg verzögert die nächste Stufe.",
+      "frFR":  "Privez d’air tous les ennemis qui respirent dans un rayon de 30 pieds autour du point choisi. Chacun effectue un jet de Vigueur. En cas de réussite, il est chancelant un round. En cas d’échec, il est à terre et inconscient jusqu’à un round par niveau de lanceur. Il refait le jet chaque round. Le premier échec supplémentaire réduit ses PV à 1, le deuxième le tue. Chaque réussite retarde l’étape suivante.",
+      "esES":  "Priva de aire a todos los enemigos que respiran en un radio de 30 pies del punto elegido. Cada uno realiza una salvación de Fortaleza. Si tiene éxito, queda grogui un asalto. Si falla, queda derribado e inconsciente hasta un asalto por nivel de lanzador. Repite la salvación cada asalto. El primer fallo posterior reduce sus PG a 1 y el segundo lo mata. Cada éxito retrasa la siguiente fase.",
+      "ruRU":  "Лишите воздуха всех дышащих врагов в пределах 30 футов от выбранной точки. Каждый совершает спасбросок Стойкости. При успехе он ошеломлён один раунд, при провале лежит ничком без сознания до одного раунда за уровень заклинателя. Каждый раунд он повторяет спасбросок. Первый последующий провал снижает его ОЗ до 1, второй убивает. Каждый успех откладывает следующую стадию."
+  },
+  {
+      "Key":  "Helaes.LandOfTheDead.Name",
+      "zhCN":  "亡者之地",
+      "enGB":  "Land of the Dead",
+      "ProcessTemplates":  false,
+      "deDE":  "Land der Toten",
+      "frFR":  "Terre des morts",
+      "esES":  "Tierra de los muertos",
+      "ruRU":  "Земля мёртвых"
+  },
+  {
+      "Key":  "Helaes.LandOfTheDead.Text",
+      "zhCN":  "诅咒指定地点周围 60 尺的区域，持续每施法者等级 1 轮。区域内的活物每轮进行一次强韧豁免，失败则同时感染目盲症、黑死病、失心疯、脑热症和寒颤症。活物死在区域内时，在一轮后按「重赋使命」的规则复苏，为你而战。疾病豁免不影响复苏，友军也会受到影响。此法术无视法术抗力。",
+      "enGB":  "Curse a 60-foot-radius area for 1 round per caster level. Each round, each living creature in it must save against Fortitude or contract blinding sickness, bubonic plague, cackle fever, mindfire and the shakes. Living creatures that die in the area rise one round later to serve you as with Repurpose, independently of their disease save. Allies are also affected. Spell resistance does not apply.",
+      "ProcessTemplates":  false,
+      "deDE":  "Verfluche einen Bereich mit 60 Fuß Radius für eine Runde pro Zauberstufe. Jede lebende Kreatur darin muss pro Runde einen Zähigkeitswurf bestehen oder erkrankt an Blindheitskrankheit, Beulenpest, Kicherfieber, Hirnfeuer und Schüttelfieber. Lebende Kreaturen, die im Bereich sterben, erheben sich nach einer Runde und dienen dir wie durch Umfunktionieren, unabhängig vom Rettungswurf gegen die Krankheiten. Auch Verbündete sind betroffen. Zauberresistenz gilt nicht.",
+      "frFR":  "Maudissez une zone de 60 pieds de rayon pendant un round par niveau de lanceur. Chaque round, chaque créature vivante dans la zone doit réussir un jet de Vigueur ou contracter le mal aveuglant, la peste bubonique, la fièvre du ricanement, le feu de l’esprit et les tremblements. Les créatures vivantes qui y meurent se relèvent un round plus tard pour vous servir comme avec Réaffectation, quel que soit leur jet contre les maladies. Les alliés sont aussi affectés. La résistance à la magie ne s’applique pas.",
+      "esES":  "Maldice un área de 60 pies de radio durante un asalto por nivel de lanzador. Cada asalto, toda criatura viva en ella debe superar una salvación de Fortaleza o contraer enfermedad cegadora, peste bubónica, fiebre de la risa, fuego mental y temblores. Las criaturas vivas que mueran en el área se alzan un asalto después para servirte como con Reutilizar, independientemente de su salvación contra las enfermedades. También afecta a aliados. No se aplica la resistencia a conjuros.",
+      "ruRU":  "Прокляните область радиусом 60 футов на один раунд за уровень заклинателя. Каждый раунд каждое живое существо в области должно пройти спасбросок Стойкости или заразиться слепящей болезнью, бубонной чумой, хохочущей лихорадкой, огнём разума и дрожью. Живые существа, погибшие в области, восстают через один раунд и служат вам, как при «Переназначении», независимо от спасброска против болезней. Эффект распространяется и на союзников. Сопротивление магии не применяется."
+  },
+  {
+      "Key":  "Helaes.Suffocating.Status",
+      "zhCN":  "目标倒地并昏迷。每轮进行强韧豁免：成功则推迟窒息，后续第一次失败使生命值降至 1，第二次失败即死亡。",
+      "enGB":  "The creature is prone and unconscious. Each round it makes a Fortitude save. Success delays suffocation. The first subsequent failure reduces its HP to 1 and the second kills it.",
+      "ProcessTemplates":  false,
+      "deDE":  "Die Kreatur liegt bewusstlos am Boden. Jede Runde legt sie einen Zähigkeitswurf ab. Ein Erfolg verzögert das Ersticken. Der erste weitere Fehlschlag senkt ihre TP auf 1, der zweite tötet sie.",
+      "frFR":  "La créature est à terre et inconsciente. Chaque round, elle effectue un jet de Vigueur. Une réussite retarde la suffocation. Le premier échec supplémentaire réduit ses PV à 1, le deuxième la tue.",
+      "esES":  "La criatura está derribada e inconsciente. Cada asalto realiza una salvación de Fortaleza. Si tiene éxito, retrasa la asfixia. El primer fallo posterior reduce sus PG a 1 y el segundo la mata.",
+      "ruRU":  "Существо лежит ничком без сознания. Каждый раунд оно совершает спасбросок Стойкости. Успех откладывает удушье. Первый последующий провал снижает его ОЗ до 1, второй убивает."
   }
 ]

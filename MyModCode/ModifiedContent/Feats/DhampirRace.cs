@@ -178,6 +178,10 @@ namespace CruoromancerTweaks.ModifiedContent.Feats
                                             Permanent = true
                                         }
                                     ]
+                                },
+                                IfFalse = new ActionList
+                                {
+                                    Actions = []
                                 }
                             },
                             new Conditional
@@ -213,6 +217,10 @@ namespace CruoromancerTweaks.ModifiedContent.Feats
                                             Permanent = true
                                         }
                                     }
+                                },
+                                IfFalse = new ActionList
+                                {
+                                    Actions = []
                                 }
                             },
                             new Conditional
@@ -248,6 +256,10 @@ namespace CruoromancerTweaks.ModifiedContent.Feats
                                             Permanent = true
                                         }
                                     }
+                                },
+                                IfFalse = new ActionList
+                                {
+                                    Actions = []
                                 }
                             },
                             new Conditional
@@ -283,6 +295,10 @@ namespace CruoromancerTweaks.ModifiedContent.Feats
                                             Permanent = true
                                         }
                                     }
+                                },
+                                IfFalse = new ActionList
+                                {
+                                    Actions = []
                                 }
                             },
                             new Conditional
@@ -318,6 +334,10 @@ namespace CruoromancerTweaks.ModifiedContent.Feats
                                             Permanent = true
                                         }
                                     }
+                                },
+                                IfFalse = new ActionList
+                                {
+                                    Actions = []
                                 }
                             },
                         ]

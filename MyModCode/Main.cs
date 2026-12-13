@@ -24,6 +24,7 @@ namespace CruoromancerTweaks
             try
             {
                 modEntry.OnToggle = OnToggle;
+                TheWillofHelaesSpells.Main.Configure(modEntry);
                 var harmony = new Harmony(modEntry.Info.Id);
                 harmony.PatchAll();
                 Logger.Info("Finished patching.");
@@ -92,6 +93,8 @@ namespace CruoromancerTweaks
                     BloodSeeker.Configure();
                     Cleric.Configure();
                     DeathTouched.Configure();
+                    LichMythic.Configure();
+                    TheWillofHelaesSpells.Main.Initialize.AfterInit();
                 }
                 catch (Exception e)
                 {
