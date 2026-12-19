@@ -52,13 +52,15 @@ namespace TheWillofHelaesSpells
     public sealed class AgeClock : UnitBuffComponentDelegate<StageData>, ITickEachRound
     {
         private static readonly string[] stages = { Id.Age1, Id.Age2, Id.Age3 };
-        public override void OnTurnOn() { if (Data.Stage == 0) Advance(); }
+        internal void StartAging() { if (Data.Stage == 0) Advance(); }
         public void OnNewRound() { if (Data.Stage < stages.Length) Advance(); }
         private void Advance()
         {
+            var next = Apply(Owner, stages[Data.Stage], Context, Buff.TimeLeft);
+            if (next == null) return;
             if (Data.Stage > 0) ByCaster(Owner, stages[Data.Stage - 1], Context.MaybeCaster)?.Remove();
-            var next = Apply(Owner, stages[Data.Stage++], Context, Buff.TimeLeft);
-            if (next != null) Buff.StoreFact(next);
+            Buff.StoreFact(next);
+            Data.Stage++;
         }
     }
 
@@ -105,13 +107,13 @@ namespace TheWillofHelaesSpells
             bool saved = Save(Context, Owner, SavingThrowType.Fortitude, Data.DC);
             if (Data.RecordSave(saved)) Buff.Remove();
             if (saved) return;
-            var source = (UnitEntityData)Data.Carrier ?? Owner;
-            Context.TriggerRule(new RuleDealStatDamage(source, Owner, StatType.Constitution, Kingmaker.RuleSystem.DiceFormula.Zero, 1) { Reason = Context });
             if (!Owner.State.HasCondition(UnitCondition.Fatigued) && !Owner.State.HasCondition(UnitCondition.Exhausted))
             {
                 var fatigue = Apply(Owner, Native.Fatigued, Context, null);
                 if (fatigue != null) Buff.StoreFact(fatigue);
             }
+            var source = (UnitEntityData)Data.Carrier ?? Owner;
+            Context.TriggerRule(new RuleDealStatDamage(source, Owner, StatType.Constitution, Kingmaker.RuleSystem.DiceFormula.Zero, 1) { Reason = Context });
         }
     }
 

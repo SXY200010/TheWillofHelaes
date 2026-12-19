@@ -1,4 +1,8 @@
 [
+  { "Key": "Helaes.SandsOfTime.MiddleAge", "zhCN": "中年", "enGB": "Middle Age", "ruRU": "Средний возраст" },
+  { "Key": "Helaes.SandsOfTime.OldAge", "zhCN": "老年", "enGB": "Old Age", "ruRU": "Старость" },
+  { "Key": "Helaes.SandsOfTime.Venerable", "zhCN": "暮年", "enGB": "Venerable", "ruRU": "Глубокая старость" },
+  { "Key": "Helaes.PlagueStrike.Rot", "zhCN": "腐热症", "enGB": "Filth Fever", "ruRU": "Грязевая лихорадка" },
   {
     "Key": "MyFeat.Name",
     "ProcessTemplates": false,

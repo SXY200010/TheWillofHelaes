@@ -57,6 +57,7 @@ namespace CruoromancerTweaks.Utils
 
                 string guid = blueprint.AssetGuid.ToString();
                 bool isCommandUndeadBuff =
+                    string.Equals(guid, TheWillofHelaesSpells.Id.Controlled, StringComparison.OrdinalIgnoreCase) ||
                     string.Equals(
                         guid,
                         CommandUndeadBuffGuid,

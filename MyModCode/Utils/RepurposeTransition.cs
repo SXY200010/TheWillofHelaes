@@ -11,8 +11,7 @@ using System.Linq;
 namespace CruoromancerTweaks.Utils
 {
     /// <summary>
-    /// Preserve friendly undead raised by the Lich spell Repurpose across area transitions.
-    /// This does not change Command Undead or the same-area follow behavior.
+    /// Preserve Repurpose minions and creatures under level-seven Control Undead.
     /// Main.Load's harmony.PatchAll() installs these patches automatically.
     /// </summary>
     internal static class RepurposeTransition
@@ -42,8 +41,14 @@ namespace CruoromancerTweaks.Utils
 
             foreach (var buff in unit.Buffs)
             {
-                // The raised minion keeps a Repurpose-named buff. Match its
-                // blueprint name, not Command Undead's two unrelated GUIDs.
+                if (string.Equals(buff.Blueprint?.AssetGuid.ToString(),
+                    TheWillofHelaesSpells.Id.Controlled, StringComparison.OrdinalIgnoreCase))
+                {
+                    var controller = buff.Context?.MaybeCaster;
+                    if (controller != null && IsCurrentPartyMember(controller))
+                        return controller;
+                    continue;
+                }
                 var name = buff.Blueprint?.name;
                 if (string.IsNullOrEmpty(name) ||
                     name.IndexOf("Repurpose", StringComparison.OrdinalIgnoreCase) < 0)

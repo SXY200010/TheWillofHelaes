@@ -252,7 +252,11 @@ namespace TheWillofHelaesSpells
                 case Effect.Age:
                     if (Undead(u) || Construct(u) || IsMapObject(u))
                         SpellMetamagic.DamageAction(DamageType.Direct, default, new DiceFormula(3, DiceType.D6), Math.Min(15, cl)).RunAction();
-                    else Apply(u, Id.AgeClock, c, Duration(TimeSpan.FromMinutes(10 * cl)));
+                    else
+                    {
+                        var clock = Apply(u, Id.AgeClock, c, Duration(TimeSpan.FromMinutes(10 * cl)));
+                        clock?.CallComponents<AgeClock>(age => age.StartAging());
+                    }
                     break;
                 case Effect.Burst:
                     if (c.HasMetamagic(Metamagic.Selective) && (u == caster || u.IsAlly(caster))) break;

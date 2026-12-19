@@ -64,11 +64,13 @@ namespace TheWillofHelaesSpells
                 .AddStatBonus(ModifierDescriptor.Penalty, stat: StatType.AdditionalAttackBonus, value: -2)
                 .AddStatBonus(ModifierDescriptor.Penalty, stat: StatType.SaveReflex, value: -2)
                 .AddComponent<AgonyRules>().Configure();
-            foreach (var pair in new[] { (Id.Age1, -1), (Id.Age2, -3), (Id.Age3, -6) })
+            foreach (var (id, penalty, name) in new[] {
+                (Id.Age1, -1, "MiddleAge"), (Id.Age2, -3, "OldAge"), (Id.Age3, -6, "Venerable") })
             {
-                var stage = Status(pair.Item1, "SandsOfTime", Native.ChronomancyAbility);
+                var stage = Status(id, "SandsOfTime", Native.ChronomancyAbility)
+                    .SetDisplayName(Catalog.Key("SandsOfTime." + name));
                 foreach (var stat in new[] { StatType.Strength, StatType.Dexterity, StatType.Constitution })
-                    stage.AddStatBonus(ModifierDescriptor.Penalty, stat: stat, value: pair.Item2);
+                    stage.AddStatBonus(ModifierDescriptor.Penalty, stat: stat, value: penalty);
                 stage.Configure();
             }
             Status(Id.AgeClock, "SandsOfTime", Native.ChronomancyAbility).AddComponent<AgeClock>().OnConfigure(b => Hide(b)).Configure();
@@ -92,6 +94,7 @@ namespace TheWillofHelaesSpells
             Status(Id.AcidImpact, "PlagueStrike", Native.MagicFangGreater)
                 .SetFxOnStart(Catalog.Get<BlueprintBuff>(Native.AcidMawBuff).FxOnStart).OnConfigure(Hide).Configure();
             Status(Id.Rot, "PlagueStrike", Native.MagicFangGreater).AddSpellDescriptorComponent(SpellDescriptor.Disease)
+                .SetDisplayName(Catalog.Key("PlagueStrike.Rot"))
                 .AddComponent<RotDisease>().Configure();
             Condition(Status(Id.Suffocating, "Suffocation", Native.WrackingRay)
                 .SetDescription(Catalog.Key("Suffocating.Status")), UnitCondition.Prone,
